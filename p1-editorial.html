@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impact-X — Proposition 1 · Éditorial « Terre & Impact »</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --font-display:'Fraunces',Georgia,serif;--font-body:'Inter',system-ui,sans-serif;
+  --forest:#0E3B2C;--brand:#1E9E1B;--brand-dark:#0E3B2C;--lime:#04BA01;--sky:#13AEFE;--cream:#F7F3EA;--sand:#EDE5D3;--ink:#1B2420;--muted:#5D6762;
+  --ad-side:#0E3B2C;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}section[id]{scroll-margin-top:96px}
+body{margin:0;font:17px/1.65 var(--font-body);color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{width:min(1200px,92vw);margin:auto}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0}
+.kicker{font:600 12px/1 var(--font-body);letter-spacing:.18em;text-transform:uppercase;color:var(--brand);display:inline-flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:28px;height:2px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font:600 15px var(--font-body);text-decoration:none;border:0;cursor:pointer;transition:.25s}
+.btn.primary{background:var(--forest);color:#fff}.btn.primary:hover{background:var(--brand)}
+.btn.line{box-shadow:inset 0 0 0 1.5px var(--forest);color:var(--forest)}.btn.line:hover{background:var(--forest);color:#fff}
+.btn.lime{background:var(--lime);color:#06260f}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(247,243,234,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(14,59,44,.08)}
+header.top .wrap{display:flex;align-items:center;gap:30px;height:78px}
+header.top .logo img{height:44px}
+header.top nav{display:flex;gap:28px;margin-left:auto;font-size:15px;font-weight:500}
+header.top nav a{text-decoration:none;position:relative}header.top nav a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--brand);transition:.3s}
+header.top nav a:hover:after{width:100%}
+.burger{display:none;margin-left:auto;background:none;border:0;font-size:26px;cursor:pointer}
+
+/* hero */
+.hero{padding:70px 0 90px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(46px,6.4vw,90px);font-weight:500;margin:22px 0 24px}
+.hero h1 em{font-style:italic;color:var(--brand)}
+.hero p.lead{font-size:20px;color:var(--muted);max-width:520px;margin:0 0 34px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-media{position:relative}
+.hero-media .arch{border-radius:300px 300px 28px 28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(14,59,44,.45)}
+.hero-media .arch img{width:100%;height:100%;object-fit:cover}
+.hero-media .float{position:absolute;left:-60px;bottom:40px;background:#fff;border-radius:20px;padding:16px;display:flex;gap:14px;align-items:center;width:320px;box-shadow:0 20px 50px -20px rgba(0,0,0,.3);text-decoration:none}
+.hero-media .float img{width:64px;height:64px;border-radius:12px;object-fit:cover}
+.hero-media .float small{color:var(--brand);font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.hero-media .float b{display:block;font:600 15px/1.3 var(--font-display)}
+.hero-media .badge{position:absolute;top:30px;right:-18px;width:120px;height:120px;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;text-align:center;font:600 13px/1.2 var(--font-body);transform:rotate(8deg)}
+.hero-media .badge b{font:600 34px/1 var(--font-display);display:block}
+
+/* stats */
+.stats{background:var(--forest);color:#fff;padding:54px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stats div{border-left:1px solid rgba(255,255,255,.18);padding-left:24px}
+.stats b{font:500 clamp(40px,4.5vw,62px)/1 var(--font-display);display:block;color:#C8F5B8}
+.stats span{font-size:14px;opacity:.75}
+
+section.blk{padding:110px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px}
+.sec-head h2{font-size:clamp(36px,4.4vw,58px);font-weight:500;max-width:720px;margin-top:16px}
+
+/* mission */
+.mission .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.collage img{border-radius:20px;object-fit:cover;width:100%;height:260px}.collage img:first-child{grid-row:span 2;height:536px}
+.mission blockquote{font:400 italic clamp(26px,2.6vw,36px)/1.3 var(--font-display);margin:24px 0;color:var(--forest)}
+.mission p{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.chain span{background:var(--sand);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:500}
+.chain i{font-style:normal;color:var(--brand);align-self:center}
+
+/* priorities */
+.prio{background:var(--sand)}
+.prio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.prio-card{background:var(--cream);border-radius:24px;overflow:hidden;transition:.35s}
+.prio-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(14,59,44,.4)}
+.prio-card img{height:240px;width:100%;object-fit:cover}
+.prio-card div{padding:26px 26px 30px}.prio-card h3{font-size:26px;margin-bottom:10px}.prio-card p{margin:0;color:var(--muted);font-size:15px}
+.prio-card .n{font:500 italic 15px var(--font-display);color:var(--brand)}
+
+/* stories */
+.stories-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:34px}
+.story-feat{position:relative;border-radius:28px;overflow:hidden;min-height:540px;display:flex;align-items:end;text-decoration:none;color:#fff}
+.story-feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.story-feat:hover img{transform:scale(1.04)}
+.story-feat:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(8,30,22,.9))}
+.story-feat div{position:relative;z-index:1;padding:38px}.story-feat h3{font-size:clamp(28px,3vw,40px);margin:14px 0 10px}
+.tag{display:inline-block;background:var(--lime);color:#06260f;font:700 11px/1 var(--font-body);letter-spacing:.1em;text-transform:uppercase;padding:7px 10px;border-radius:6px}
+.tag.alt{background:var(--sand);color:var(--forest)}
+.story-list{display:flex;flex-direction:column;gap:22px}
+.story-row{display:grid;grid-template-columns:150px 1fr;gap:20px;text-decoration:none;align-items:center;padding-bottom:22px;border-bottom:1px solid rgba(14,59,44,.12)}
+.story-row img{width:150px;height:110px;object-fit:cover;border-radius:16px}
+.story-row h3{font-size:21px;margin:8px 0 6px;transition:.2s}.story-row:hover h3{color:var(--brand)}
+.meta{font-size:13px;color:var(--muted)}
+
+/* gallery */
+.gallery{columns:4 220px;column-gap:14px}.gallery img{width:100%;margin-bottom:14px;border-radius:16px;break-inside:avoid;transition:.4s;filter:saturate(.9)}
+.gallery img:hover{filter:saturate(1.15);transform:scale(1.01)}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.team-grid figure{margin:0}.team-grid img{aspect-ratio:3/4;width:100%;object-fit:cover;border-radius:200px 200px 20px 20px;background:var(--sand)}
+.team-grid figcaption{padding-top:14px}.team-grid b{font:600 20px var(--font-display);display:block}.team-grid span{font-size:14px;color:var(--muted)}
+
+/* engage */
+.engage{padding:0 0 110px}
+.engage .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.engage .card{border-radius:28px;padding:50px;position:relative;overflow:hidden}
+.engage .give{background:var(--forest);color:#fff}.engage .vol{background:var(--sky);color:#04263a}
+.engage h3{font-size:40px;font-weight:500;margin:16px 0 14px}.engage p{opacity:.85;max-width:430px}
+.amounts{display:flex;gap:10px;margin:24px 0;flex-wrap:wrap}
+.amounts button{border:1.5px solid rgba(255,255,255,.35);background:none;color:#fff;border-radius:999px;padding:10px 18px;font:600 15px var(--font-body);cursor:pointer}
+.amounts button.on,.amounts button:hover{background:#fff;color:var(--forest)}
+.engage .kicker{color:inherit;opacity:.85}
+
+/* faq + contact */
+.faqc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.faq-item{border-bottom:1px solid rgba(14,59,44,.15)}
+.faq-item button{width:100%;text-align:left;background:none;border:0;padding:22px 0;font:500 20px var(--font-display);cursor:pointer;display:flex;justify-content:space-between;gap:20px;color:var(--ink)}
+.faq-item button:after{content:"+";font:300 28px/1 var(--font-body);transition:.3s;color:var(--brand)}
+.faq-item.open button:after{transform:rotate(45deg)}
+.faq-item p{max-height:0;overflow:hidden;margin:0;color:var(--muted);transition:max-height .4s,padding .4s}
+.faq-item.open p{max-height:200px;padding-bottom:22px}
+form.contact{background:#fff;border-radius:28px;padding:40px;display:grid;gap:14px}
+form.contact h3{font-size:34px;font-weight:500}
+form.contact input,form.contact textarea,form.contact select{border:0;border-bottom:1.5px solid #d8d2c2;padding:12px 0;font:16px var(--font-body);background:none;width:100%}
+form.contact input:focus,form.contact textarea:focus{outline:0;border-color:var(--brand)}
+
+/* footer */
+footer{background:#0A2B20;color:#cfe0d7;padding:80px 0 30px}
+footer .wrap{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+footer .big{font:500 clamp(30px,3vw,44px)/1.1 var(--font-display);color:#fff;margin:0 0 20px}
+footer h4{font:600 12px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:#7FA894;margin:0 0 16px}
+footer a{display:block;text-decoration:none;margin-bottom:8px;opacity:.85}footer a:hover{opacity:1;color:#C8F5B8}
+footer .logo{background:#fff;border-radius:12px;padding:6px 10px;display:inline-block;margin-bottom:20px}footer .logo img{height:36px}
+footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:24px;margin-top:30px;font-size:13px;opacity:.6;display:flex;justify-content:space-between}
+
+/* blog page */
+.blog-hero{padding:80px 0 40px}.blog-hero h1{font-size:clamp(52px,7vw,100px);font-weight:500}.blog-hero h1 em{color:var(--brand)}
+.blog-hero p{font-size:20px;color:var(--muted);max-width:600px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:30px 0 50px}
+.filters a{text-decoration:none;padding:9px 18px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(14,59,44,.2);font-size:14px;font-weight:500}
+.filters a.on,.filters a:hover{background:var(--forest);color:#fff}
+.filters input{margin-left:auto;border:0;border-bottom:1.5px solid rgba(14,59,44,.3);background:none;padding:10px 4px;font:15px var(--font-body);width:240px}
+.filters input:focus{outline:0;border-color:var(--brand)}
+.post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 30px;padding-bottom:110px}
+.post-card{text-decoration:none;display:block}.post-card .im{border-radius:22px;overflow:hidden;aspect-ratio:4/3;margin-bottom:18px}
+.post-card img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.post-card:hover img{transform:scale(1.05)}
+.post-card h3{font-size:25px;margin:12px 0 8px}.post-card p{color:var(--muted);font-size:15px;margin:0 0 10px}
+.post-card.big{grid-column:1/-1;display:grid;grid-template-columns:1.4fr 1fr;gap:50px;align-items:center}
+.post-card.big .im{aspect-ratio:16/10;margin:0}.post-card.big h3{font-size:clamp(32px,3.6vw,50px);font-weight:500}
+.empty{padding:60px 0 120px;color:var(--muted);font-size:18px}
+
+/* article */
+.art-head{padding:70px 0 40px;text-align:center}.art-head h1{font-size:clamp(40px,5.4vw,74px);font-weight:500;max-width:980px;margin:22px auto}
+.art-cover{width:min(1300px,96vw);margin:0 auto;border-radius:30px;overflow:hidden;aspect-ratio:21/9}.art-cover img{width:100%;height:100%;object-fit:cover}
+.prose{width:min(720px,90vw);margin:60px auto 40px;font-size:19px;line-height:1.8}
+.prose>p:first-child:first-letter{font:600 84px/0.8 var(--font-display);float:left;padding:8px 12px 0 0;color:var(--brand)}
+.prose h2{font-size:34px;margin:44px 0 14px}.prose img{border-radius:18px;margin:30px 0}
+.prose blockquote{font:italic 26px/1.4 var(--font-display);border-left:3px solid var(--lime);margin:34px 0;padding-left:26px;color:var(--forest)}
+.share{width:min(720px,90vw);margin:0 auto 90px;display:flex;gap:10px;align-items:center;padding-top:30px;border-top:1px solid rgba(14,59,44,.15);font-size:14px;color:var(--muted)}
+.share a{padding:8px 14px;border-radius:999px;background:var(--sand);text-decoration:none;color:var(--forest);font-weight:600}
+.related{background:var(--sand);padding:90px 0}.related .post-grid{padding:0}
+
+@media(max-width:960px){
+  header.top nav{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);flex-direction:column;padding:20px 4vw;gap:16px;border-bottom:1px solid #ddd}
+  header.top.nav-open nav{display:flex}.burger{display:block}header.top .btn{display:none}
+  .hero .wrap,.mission .wrap,.stories-grid,.engage .wrap,.faqc .wrap,.post-card.big{grid-template-columns:1fr}
+  .hero-media .float{left:10px;right:10px;width:auto}.hero-media .badge{right:10px}
+  .stats .wrap,.team-grid{grid-template-columns:repeat(2,1fr)}.prio-grid,.post-grid{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr 1fr}.collage img:first-child{height:400px}.collage img{height:192px}
+  section.blk{padding:70px 0}.sec-head{flex-direction:column;align-items:start}.engage .card{padding:34px}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="core.js"></script>
+<script>
+const card = (p, c, big) => `<a class="post-card ${big ? 'big' : ''}" href="#/blog/${p.id}" data-post>
+  <div class="im"><img src="${c.esc(p.cover)}" alt="" loading="lazy"></div>
+  <div><span class="tag alt">${c.esc(p.cat)}</span><h3>${c.esc(p.title)}</h3><p>${c.esc(p.excerpt)}</p><div class="meta">${c.fdate(p.date)} · ${c.readTime(p.body)} de lecture</div></div></a>`;
+
+IX.theme = {
+  header: c => `<header class="top"><div class="wrap">
+    <a class="logo" href="#/"><img src="${c.IMG.logo}" alt="Impact-X"></a>
+    <nav><a href="#/" data-scroll="mission">Mission</a><a href="#/" data-scroll="priorites">Nos actions</a><a href="#/blog">Actualités</a><a href="#/" data-scroll="engager">S’engager</a><a href="#/" data-scroll="contact">Contact</a></nav>
+    <a class="btn primary" href="#/" data-scroll="engager">Faire un don ♥</a>
+    <button class="burger" data-menu aria-label="Menu">☰</button></div></header>`,
+
+  footer: c => `<footer id="contact-f"><div class="wrap">
+    <div><span class="logo"><img src="${c.IMG.logo}" alt="Impact-X"></span><p class="big">Ce monde a du potentiel.<br><em>Faisons-le éclore.</em></p></div>
+    <div><h4>Explorer</h4><a href="#/" data-scroll="mission">Mission</a><a href="#/" data-scroll="priorites">Nos actions</a><a href="#/blog">Actualités</a><a href="#/admin">Espace admin</a></div>
+    <div><h4>S’engager</h4><a href="#/" data-scroll="engager">Faire un don</a><a href="#/" data-scroll="engager">Devenir volontaire</a><a href="#/" data-scroll="contact">Devenir partenaire</a></div>
+    <div><h4>Contact</h4><a href="mailto:${c.esc(c.site.email)}">${c.esc(c.site.email)}</a><a>${c.esc(c.site.phone)}</a><a>${c.esc(c.site.city)}</a><a href="${c.site.facebook}" target="_blank" rel="noopener">Facebook ↗</a></div>
+    <div class="legal"><span>© 2026 Impact-X – Action for Innovation & Impact</span><span>Organisation à but non lucratif</span></div></div></footer>`,
+
+  home: c => {
+    const s = c.site, latest = c.posts[0], feat = c.posts.find(p => p.featured) || latest, others = c.posts.filter(p => p !== feat).slice(0, 3);
+    return `
+    <section class="hero"><div class="wrap">
+      <div><span class="kicker">${c.esc(s.heroKicker)}</span>
+        <h1>${c.esc(s.heroTitle).replace(/impact/i, '<em>$&</em>')}</h1>
+        <p class="lead">${c.esc(s.heroText)}</p>
+        <div class="ctas"><a class="btn primary" href="#/" data-scroll="engager">Soutenir l’action →</a><a class="btn line" href="#/blog">Lire nos actualités</a></div></div>
+      <div class="hero-media"><div class="arch"><img src="${c.esc(s.heroImage)}" alt="Communauté accompagnée par Impact-X"></div>
+        <div class="badge"><span><b>${s.stats[1].n}${s.stats[1].s}</b>volontaires</span></div>
+        ${latest ? `<a class="float" href="#/blog/${latest.id}"><img src="${c.esc(latest.cover)}" alt=""><span><small>À la une</small><b>${c.esc(latest.title)}</b></span></a>` : ''}</div>
+    </div></section>
+
+    <section class="stats"><div class="wrap">${s.stats.map(x => `<div><b data-count="${x.n}" data-suffix="${c.esc(x.s)}">0</b><span>${c.esc(x.l)}</span></div>`).join('')}</div></section>
+
+    <section class="blk mission" id="mission"><div class="wrap">
+      <div class="collage rv"><img src="${c.IMG.community}" alt=""><img src="${c.IMG.research}" alt=""><img src="${c.IMG.g2}" alt=""></div>
+      <div class="rv"><span class="kicker">La ferme conviction d’impacter</span>
+        <blockquote>« Nous ne voulons pas seulement comprendre les problèmes, mais contribuer à les résoudre. »</blockquote>
+        <p>Portée par des experts engagés, Impact-X agit à travers la collecte et l’analyse des données, la rigueur scientifique, l’innovation sociale et la force des partenariats — pour des solutions concrètes, durables et adaptées aux réalités des communautés.</p>
+        <div class="chain"><span>Données</span><i>→</i><span>Connaissances</span><i>→</i><span>Solutions</span><i>→</i><span>Impact durable</span></div></div>
+    </div></section>
+
+    <section class="blk prio" id="priorites"><div class="wrap">
+      <div class="sec-head"><div><span class="kicker">Nos priorités d’action</span><h2>Les défis de notre temps, au cœur de notre engagement</h2></div><a class="btn line" href="#/blog">Tous nos projets →</a></div>
+      <div class="prio-grid">${c.PRIORITIES.map((p, i) => `<article class="prio-card rv"><img src="${p.img}" alt="" loading="lazy"><div><span class="n">0${i + 1}</span><h3>${p.t}</h3><p>${p.d}</p></div></article>`).join('')}</div>
+    </div></section>
+
+    <section class="blk"><div class="wrap">
+      <div class="sec-head"><div><span class="kicker">Histoires de terrain</span><h2>Ce qui se passe en ce moment chez Impact-X</h2></div><a class="btn line" href="#/blog">Voir le blog →</a></div>
+      ${feat ? `<div class="stories-grid">
+        <a class="story-feat rv" href="#/blog/${feat.id}"><img src="${c.esc(feat.cover)}" alt=""><div><span class="tag">${c.esc(feat.cat)}</span><h3>${c.esc(feat.title)}</h3><span class="meta" style="color:#d6e6dc">${c.fdate(feat.date)}</span></div></a>
+        <div class="story-list">${others.map(p => `<a class="story-row rv" href="#/blog/${p.id}"><img src="${c.esc(p.cover)}" alt="" loading="lazy"><div><span class="tag alt">${c.esc(p.cat)}</span><h3>${c.esc(p.title)}</h3><span class="meta">${c.fdate(p.date)} · ${c.readTime(p.body)}</span></div></a>`).join('')}</div>
+      </div>` : '<p class="empty">Aucun article publié pour le moment.</p>'}
+    </div></section>
+
+    <section class="blk" style="padding-top:0"><div class="wrap">
+      <div class="sec-head"><div><span class="kicker">Sur le terrain</span><h2>Ils agissent avec nous</h2></div></div>
+      <div class="gallery">${['g6', 'g3', 'g2', 'g8', 'g1', 'g4', 'g7', 'g5'].map(k => `<img src="${c.IMG[k]}" alt="" loading="lazy">`).join('')}</div>
+      <div class="team-grid" style="margin-top:70px">${c.TEAM.map(t => `<figure class="rv"><img src="${t.img}" alt="${t.n}" loading="lazy"><figcaption><b>${t.n}</b><span>${t.r}</span></figcaption></figure>`).join('')}</div>
+    </div></section>
+
+    <section class="engage" id="engager"><div class="wrap">
+      <div class="card give rv"><span class="kicker">Faire un don</span><h3>Un geste pour aujourd’hui, un impact pour demain.</h3><p>Votre don finance directement les actions de terrain : enfants, formations, enquêtes.</p>
+        <div class="amounts"><button data-amount>5 000 F</button><button data-amount class="on">10 000 F</button><button data-amount>25 000 F</button><button data-amount>Autre</button></div>
+        <a class="btn lime" href="#/" data-scroll="contact">Je donne →</a></div>
+      <div class="card vol rv"><span class="kicker">Devenir volontaire</span><h3>Parce que chaque geste compte.</h3><p>Étudiant·e, professionnel·le, retraité·e : rejoignez un réseau d’acteurs engagés, sur le terrain ou à distance.</p><br><a class="btn primary" href="#/" data-scroll="contact">Je m’engage →</a></div>
+    </div></section>
+
+    <section class="blk faqc" id="contact" style="padding-top:0"><div class="wrap">
+      <div><span class="kicker">FAQ</span><h2 style="font-size:46px;font-weight:500;margin:16px 0 30px">Tout ce que vous devez savoir</h2>
+        ${c.FAQ.map(f => `<div class="faq-item"><button data-faq>${f[0]}</button><p>${f[1]}</p></div>`).join('')}</div>
+      <form class="contact" data-demo><h3>Écrivez-nous</h3><p class="meta" style="margin:0">Partenaire, volontaire, expert ou simplement curieux : nous sommes à votre écoute.</p>
+        <input placeholder="Nom complet" required><input type="email" placeholder="E-mail" required>
+        <select><option>Je souhaite devenir volontaire</option><option>Je souhaite devenir partenaire</option><option>Je souhaite faire un don</option><option>Autre demande</option></select>
+        <textarea rows="4" placeholder="Votre message"></textarea><button class="btn primary" style="justify-self:start">Envoyer →</button></form>
+    </div></section>`;
+  },
+
+  blog: (c, cat) => {
+    const list = c.posts.filter(p => !cat || p.cat === cat);
+    const [first, ...rest] = list;
+    return `<section class="blog-hero"><div class="wrap"><span class="kicker">Le journal d’Impact-X</span><h1>Actualités <em>&</em> récits</h1>
+      <p>Projets, formations, événements et résultats de recherche — racontés par celles et ceux qui les vivent.</p>
+      <div class="filters"><a href="#/blog" class="${!cat ? 'on' : ''}">Tout</a>${c.CATS.map(k => `<a href="#/blog/${encodeURIComponent(k)}" class="${cat === k ? 'on' : ''}">${k}</a>`).join('')}<input data-search placeholder="Rechercher un article…"></div>
+      ${first ? `<div class="post-grid">${card(first, c, true)}${rest.map(p => card(p, c)).join('')}</div>` : '<p class="empty">Aucun article dans cette catégorie pour le moment.</p>'}
+    </div></section>`;
+  },
+
+  post: (p, c) => {
+    const rel = c.posts.filter(x => x.id !== p.id).slice(0, 3);
+    return `<article><div class="art-head wrap"><span class="tag">${c.esc(p.cat)}</span><h1>${c.esc(p.title)}</h1><div class="meta">${c.esc(p.author)} · ${c.fdate(p.date)} · ${c.readTime(p.body)} de lecture${p.status !== 'published' ? ' · <b style="color:#b26b00">BROUILLON</b>' : ''}</div></div>
+      <div class="art-cover"><img src="${c.esc(p.cover)}" alt=""></div>
+      <div class="prose">${p.body}</div>
+      <div class="share">Partager : <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(location.href)}" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/?text=${encodeURIComponent(p.title + ' ' + location.href)}" target="_blank" rel="noopener">WhatsApp</a><a href="#/blog" style="margin-left:auto">← Toutes les actualités</a></div></article>
+      ${rel.length ? `<section class="related"><div class="wrap"><div class="sec-head"><h2>À lire aussi</h2></div><div class="post-grid">${rel.map(x => card(x, c)).join('')}</div></div></section>` : ''}`;
+  }
+};
+IX.boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impact-X — Proposition 3 · « Communauté vivante »</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --font-display:'Bricolage Grotesque',system-ui,sans-serif;--font-body:'DM Sans',system-ui,sans-serif;
+  --green:#04BA01;--brand:#13A10E;--brand-dark:#123B1A;--sky:#13AEFE;--sun:#FFC83D;--coral:#FF6B4A;--paper:#FFFBF3;--ink:#16201A;--muted:#5E6A62;
+  --ad-side:#123B1A;
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M0 30 L15 15 L30 30 L15 45Z M30 30 L45 15 L60 30 L45 45Z' fill='%23000' fill-opacity='.08'/%3E%3Cpath d='M15 0 L30 15 L45 0Z M15 60 L30 45 L45 60Z' fill='%23000' fill-opacity='.05'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}section[id]{scroll-margin-top:96px}
+body{margin:0;font:17px/1.6 var(--font-body);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{width:min(1220px,92vw);margin:auto}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;letter-spacing:-.03em;line-height:.98;margin:0}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font:700 13px var(--font-body);box-shadow:3px 3px 0 var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font:700 16px var(--font-body);text-decoration:none;border:2px solid var(--ink);cursor:pointer;transition:.15s;box-shadow:4px 4px 0 var(--ink);color:var(--ink)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.g{background:var(--green);color:#fff}.btn.y{background:var(--sun)}.btn.w{background:#fff}.btn.b{background:var(--sky);color:#fff}
+.rv{opacity:0;transform:translateY(26px) scale(.98);transition:.6s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.hl{background:var(--sun);padding:0 .15em;border-radius:.2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+header.top{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:2px solid var(--ink)}
+header.top .wrap{display:flex;align-items:center;gap:26px;height:80px}
+header.top .logo img{height:46px}
+header.top nav{display:flex;gap:4px;margin-left:auto}
+header.top nav a{text-decoration:none;font-weight:600;padding:8px 14px;border-radius:999px;font-size:15px}header.top nav a:hover{background:var(--sun)}
+.burger{display:none;margin-left:auto;background:none;border:0;font-size:26px;cursor:pointer}
+
+/* hero */
+.hero{padding:60px 0 0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(50px,7vw,104px);margin:22px 0}
+.hero p{font-size:20px;color:var(--muted);max-width:520px;margin:0 0 30px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.stack{position:relative;height:600px}
+.stack .ph{position:absolute;border:3px solid var(--ink);border-radius:28px;overflow:hidden;box-shadow:8px 8px 0 var(--ink);background:#fff}
+.stack .ph img{width:100%;height:100%;object-fit:cover}
+.stack .a{width:72%;height:78%;right:0;top:0;transform:rotate(3deg)}
+.stack .b{width:48%;height:44%;left:0;bottom:6%;transform:rotate(-5deg)}
+.stack .sticker{position:absolute;left:8%;top:12%;width:140px;height:140px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;text-align:center;font:800 15px/1.1 var(--font-display);border:3px solid var(--ink);transform:rotate(-12deg);animation:spin 18s linear infinite;z-index:2}
+.stack .sticker b{font-size:40px;display:block}
+@keyframes spin{50%{transform:rotate(8deg) scale(1.05)}}
+.stack .note{position:absolute;right:4%;bottom:0;background:var(--sun);border:3px solid var(--ink);border-radius:18px;padding:14px 18px;font:700 15px/1.3 var(--font-body);max-width:260px;transform:rotate(2deg);box-shadow:5px 5px 0 var(--ink);text-decoration:none;z-index:2}
+.stack .note small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.1em;opacity:.7}
+
+/* marquee */
+.marquee{background:var(--ink);color:var(--paper);overflow:hidden;border-block:2px solid var(--ink);margin-top:70px;transform:rotate(-1.5deg) scale(1.03)}
+.marquee div{display:flex;gap:40px;padding:18px 0;white-space:nowrap;animation:mq 30s linear infinite;width:max-content;font:800 28px var(--font-display)}
+.marquee span:nth-child(even){color:var(--sun)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section.blk{padding:110px 0}
+.sec-title{text-align:center;max-width:820px;margin:0 auto 60px}
+.sec-title h2{font-size:clamp(40px,5vw,72px);margin-top:18px}
+.sec-title p{color:var(--muted);font-size:19px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{border:3px solid var(--ink);border-radius:26px;padding:28px;box-shadow:6px 6px 0 var(--ink);background-image:var(--pattern)}
+.stat:nth-child(1){background-color:var(--green);color:#fff}.stat:nth-child(2){background-color:var(--sky);color:#fff}.stat:nth-child(3){background-color:var(--sun)}.stat:nth-child(4){background-color:var(--coral);color:#fff}
+.stat b{font:800 clamp(48px,5vw,72px)/1 var(--font-display);display:block}.stat span{font-weight:700}
+
+/* mission */
+.mission .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.mission h2{font-size:clamp(38px,4.4vw,60px);margin:18px 0 22px}
+.mission p{color:var(--muted);font-size:18px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.steps div{border:2px solid var(--ink);border-radius:18px;padding:16px;background:#fff;font-weight:700}
+.steps div small{display:block;font:800 26px var(--font-display);color:var(--brand)}
+.round{border-radius:50% 50% 30px 30px;border:3px solid var(--ink);overflow:hidden;aspect-ratio:4/5;box-shadow:10px 10px 0 var(--sky)}
+.round img{width:100%;height:100%;object-fit:cover}
+
+/* priorities */
+.prio{background:var(--green);background-image:var(--pattern);border-block:3px solid var(--ink);color:#fff}
+.prio .sec-title p{color:#e3f7e3}.prio .pill{color:var(--ink)}
+.prio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pcard{background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:28px;overflow:hidden;box-shadow:8px 8px 0 var(--ink);transition:.2s}
+.pcard:nth-child(2){transform:translateY(30px)}
+.pcard:hover{transform:rotate(-1deg) translateY(-6px)}
+.pcard img{height:230px;width:100%;object-fit:cover;border-bottom:3px solid var(--ink)}
+.pcard div{padding:24px}.pcard h3{font-size:28px;margin:10px 0}.pcard p{margin:0;color:var(--muted)}
+.ico{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:22px;border:2px solid var(--ink);background:var(--sun)}
+
+/* posts */
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.post{border:3px solid var(--ink);border-radius:26px;overflow:hidden;background:#fff;text-decoration:none;display:flex;flex-direction:column;box-shadow:6px 6px 0 var(--ink);transition:.2s}
+.post:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.post .im{position:relative;aspect-ratio:4/3;border-bottom:3px solid var(--ink)}.post .im img{width:100%;height:100%;object-fit:cover}
+.post .im .pill{position:absolute;left:14px;top:14px;box-shadow:none}
+.post div.t{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.post h3{font-size:25px;line-height:1.05}.post p{margin:0;color:var(--muted);font-size:15px}
+.post .meta{margin-top:auto;font-size:13px;font-weight:700;color:var(--muted)}
+.c-Humanitaire{background:var(--coral)!important;color:#fff}.c-Recherche{background:var(--sky)!important;color:#fff}.c-Formation{background:var(--sun)!important}.c-Événement{background:var(--green)!important;color:#fff}.c-Innovation{background:#B98CFF!important}
+.post.wide{grid-column:span 2;flex-direction:row}.post.wide .im{flex:1.2;aspect-ratio:auto;border-bottom:0;border-right:3px solid var(--ink)}.post.wide div.t{flex:1;padding:32px;justify-content:center}.post.wide h3{font-size:clamp(28px,3vw,42px)}
+
+/* gallery & team */
+.polaroids{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+.polaroids figure{margin:0;background:#fff;border:2px solid var(--ink);padding:10px 10px 14px;border-radius:6px;width:230px;box-shadow:4px 4px 0 var(--ink);transition:.25s}
+.polaroids figure:nth-child(odd){transform:rotate(-3deg)}.polaroids figure:nth-child(even){transform:rotate(2.5deg) translateY(16px)}
+.polaroids figure:hover{transform:rotate(0) scale(1.06);z-index:2}
+.polaroids img{aspect-ratio:1;object-fit:cover;width:100%;border-radius:2px}
+.polaroids figcaption{font:700 15px var(--font-display);text-align:center;padding-top:10px}
+.polaroids figcaption small{display:block;font:500 13px var(--font-body);color:var(--muted)}
+
+/* engage */
+.engage{background:var(--sun);background-image:var(--pattern);border-block:3px solid var(--ink)}
+.engage .wrap{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.ebox{background:var(--paper);border:3px solid var(--ink);border-radius:30px;padding:40px;box-shadow:8px 8px 0 var(--ink)}
+.ebox h3{font-size:clamp(32px,3.4vw,48px);margin:16px 0 12px}.ebox p{color:var(--muted)}
+.amounts{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 26px}
+.amounts button{border:2px solid var(--ink);background:#fff;border-radius:14px;padding:12px 18px;font:800 17px var(--font-display);cursor:pointer}
+.amounts button.on{background:var(--green);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+
+.faqc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.faq-item{border:2px solid var(--ink);border-radius:18px;margin-bottom:12px;background:#fff;overflow:hidden}
+.faq-item button{width:100%;text-align:left;background:none;border:0;padding:18px 22px;font:700 18px var(--font-display);cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink)}
+.faq-item button:after{content:"+";width:28px;height:28px;flex:none;border-radius:50%;background:var(--sun);border:2px solid var(--ink);display:grid;place-items:center;font:800 16px/1 var(--font-body);transition:.3s}
+.faq-item.open button:after{transform:rotate(45deg);background:var(--green);color:#fff}
+.faq-item p{max-height:0;margin:0;padding:0 22px;color:var(--muted);transition:.35s}.faq-item.open p{max-height:200px;padding-bottom:18px}
+form.contact{background:var(--sky);border:3px solid var(--ink);border-radius:30px;padding:36px;display:grid;gap:12px;box-shadow:8px 8px 0 var(--ink);color:#fff}
+form.contact h3{font-size:42px}
+form.contact input,form.contact textarea,form.contact select{border:2px solid var(--ink);border-radius:14px;padding:13px 14px;font:16px var(--font-body);background:#fff}
+form.contact .btn{justify-self:start}
+
+footer{background:var(--ink);color:#dfe7e1;padding:80px 0 30px}
+footer .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+footer .logo{background:var(--paper);border-radius:16px;padding:8px 12px;display:inline-block}footer .logo img{height:40px}
+footer h4{font:800 18px var(--font-display);color:var(--sun);margin:0 0 14px}
+footer a{display:block;text-decoration:none;margin-bottom:8px;opacity:.85}footer a:hover{opacity:1;color:var(--sun)}
+footer .big{font:800 clamp(30px,3vw,44px)/1 var(--font-display);color:#fff;margin:20px 0 0}
+footer .legal{grid-column:1/-1;border-top:1px solid #33403a;padding-top:22px;margin-top:20px;font-size:14px;opacity:.6;display:flex;justify-content:space-between}
+
+/* blog page */
+.bhero{background:var(--sky);background-image:var(--pattern);border-bottom:3px solid var(--ink);padding:80px 0 60px;color:#fff;text-align:center}
+.bhero h1{font-size:clamp(56px,8vw,120px)}.bhero p{font-size:20px;max-width:600px;margin:16px auto 30px}
+.bhero .pill{color:var(--ink)}
+.cats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.cats a{text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px}
+.cats a.on,.cats a:hover{background:var(--sun);box-shadow:3px 3px 0 var(--ink)}
+.search{display:block;margin:24px auto 0;width:min(420px,90%);border:2px solid var(--ink);border-radius:999px;padding:13px 20px;font:16px var(--font-body);box-shadow:4px 4px 0 var(--ink)}
+
+/* article */
+.ahead{padding:70px 0 0;text-align:center}
+.ahead h1{font-size:clamp(42px,6vw,82px);max-width:1000px;margin:22px auto}
+.ahead .meta{font-weight:700;color:var(--muted)}
+.acover{width:min(1100px,92vw);margin:40px auto 0;border:3px solid var(--ink);border-radius:32px;overflow:hidden;box-shadow:10px 10px 0 var(--ink);aspect-ratio:16/8}.acover img{width:100%;height:100%;object-fit:cover}
+.prose{width:min(720px,90vw);margin:70px auto 40px;font-size:19px;line-height:1.8}
+.prose h2{font-size:36px;margin:40px 0 12px}.prose img{border:3px solid var(--ink);border-radius:18px}
+.prose blockquote{background:var(--sun);border:2px solid var(--ink);border-radius:20px;margin:30px 0;padding:20px 26px;font:700 22px/1.35 var(--font-display);box-shadow:5px 5px 0 var(--ink)}
+.prose ul{padding-left:0;list-style:none}.prose li{padding-left:34px;position:relative;margin-bottom:8px}.prose li:before{content:"✓";position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;display:grid;place-items:center;font-weight:800}
+.share{width:min(720px,90vw);margin:0 auto 90px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+@media(max-width:980px){
+  header.top nav{display:none;position:absolute;top:80px;left:0;right:0;background:var(--paper);flex-direction:column;padding:16px 4vw;border-bottom:2px solid var(--ink)}
+  header.top.nav-open nav{display:flex}.burger{display:block}header.top .btn{display:none}
+  .hero .wrap,.mission .wrap,.engage .wrap,.faqc .wrap{grid-template-columns:1fr}
+  .stack{height:440px}.stats{grid-template-columns:1fr 1fr}.prio-grid,.pgrid{grid-template-columns:1fr}.pcard:nth-child(2){transform:none}
+  .post.wide{grid-column:auto;flex-direction:column}.post.wide .im{border-right:0;border-bottom:3px solid var(--ink);aspect-ratio:4/3}
+  footer .wrap{grid-template-columns:1fr 1fr}section.blk{padding:70px 0}.ebox{padding:28px}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="core.js"></script>
+<script>
+const post = (p, c, wide) => `<a class="post ${wide ? 'wide' : ''} rv" href="#/blog/${p.id}" data-post><div class="im"><img src="${c.esc(p.cover)}" alt="" loading="lazy"><span class="pill c-${c.esc(p.cat)}">${c.esc(p.cat)}</span></div>
+  <div class="t"><h3>${c.esc(p.title)}</h3><p>${c.esc(p.excerpt)}</p><span class="meta">${c.fdate(p.date)} · ${c.readTime(p.body)}</span></div></a>`;
+
+IX.theme = {
+  header: c => `<header class="top"><div class="wrap">
+    <a class="logo" href="#/"><img src="${c.IMG.logo}" alt="Impact-X"></a>
+    <nav><a href="#/" data-scroll="mission">Qui sommes-nous</a><a href="#/" data-scroll="actions">Nos actions</a><a href="#/blog">Le blog</a><a href="#/" data-scroll="equipe">L’équipe</a><a href="#/" data-scroll="contact">Contact</a></nav>
+    <a class="btn y" href="#/" data-scroll="engager" style="padding:10px 18px">Faire un don ♥</a><button class="burger" data-menu aria-label="Menu">☰</button></div></header>`,
+
+  footer: c => `<footer><div class="wrap">
+    <div><span class="logo"><img src="${c.IMG.logo}" alt=""></span><p class="big">Ensemble, faisons éclore le potentiel de ce monde.</p></div>
+    <div><h4>Découvrir</h4><a href="#/" data-scroll="mission">Qui sommes-nous</a><a href="#/" data-scroll="actions">Nos actions</a><a href="#/blog">Le blog</a><a href="#/admin">Espace admin</a></div>
+    <div><h4>S’engager</h4><a href="#/" data-scroll="engager">Faire un don</a><a href="#/" data-scroll="engager">Devenir volontaire</a><a href="#/" data-scroll="contact">Devenir partenaire</a></div>
+    <div><h4>Nous trouver</h4><a href="mailto:${c.esc(c.site.email)}">${c.esc(c.site.email)}</a><a>${c.esc(c.site.phone)}</a><a>${c.esc(c.site.city)}</a><a href="${c.site.facebook}" target="_blank" rel="noopener">Facebook ↗</a></div>
+    <div class="legal"><span>© 2026 Impact-X – Action for Innovation & Impact</span><span>Fait avec ♥ au Bénin</span></div></div></footer>`,
+
+  home: c => {
+    const s = c.site, latest = c.posts[0], feat = c.posts.find(p => p.featured) || latest, others = c.posts.filter(p => p !== feat).slice(0, 4);
+    const words = ['Données', 'Communautés', 'Innovation', 'Solidarité', 'Recherche', 'Volontariat', 'Impact durable', 'Bénin'];
+    return `
+    <section class="hero"><div class="wrap">
+      <div><span class="pill">🌱 ${c.esc(s.heroKicker)}</span><h1>${c.esc(s.heroTitle).replace(/impact/i, '<span class="hl">$&</span>')}</h1><p>${c.esc(s.heroText)}</p>
+        <div class="ctas"><a class="btn g" href="#/" data-scroll="engager">Je m’engage →</a><a class="btn w" href="#/blog">Nos histoires</a></div></div>
+      <div class="stack"><div class="ph a"><img src="${c.esc(s.heroImage)}" alt=""></div><div class="ph b"><img src="${c.IMG.g8}" alt=""></div>
+        <div class="sticker"><span><b>${s.stats[1].n}${c.esc(s.stats[1].s)}</b>volontaires</span></div>
+        ${latest ? `<a class="note" href="#/blog/${latest.id}"><small>📣 Dernière actu</small>${c.esc(latest.title)}</a>` : ''}</div>
+    </div>
+    <div class="marquee"><div>${[...words, ...words].map(w => `<span>${w} ✦</span>`).join('')}</div></div></section>
+
+    <section class="blk"><div class="wrap"><div class="stats">${s.stats.map(x => `<div class="stat rv"><b data-count="${x.n}" data-suffix="${c.esc(x.s)}">0</b><span>${c.esc(x.l)}</span></div>`).join('')}</div></div></section>
+
+    <section class="blk mission" id="mission" style="padding-top:0"><div class="wrap">
+      <div class="round rv"><img src="${c.IMG.community}" alt=""></div>
+      <div class="rv"><span class="pill">💡 La ferme conviction d’impacter</span><h2>On ne veut pas juste comprendre les problèmes. <span class="hl">On veut les résoudre.</span></h2>
+        <p>Portée par des experts engagés, Impact-X agit par la collecte et l’analyse des données, la rigueur scientifique, l’innovation sociale et la force des partenariats.</p>
+        <div class="steps"><div><small>01</small>Données → connaissances</div><div><small>02</small>Connaissances → solutions</div><div><small>03</small>Solutions → impact</div><div><small>04</small>Avec les communautés</div></div></div>
+    </div></section>
+
+    <section class="blk prio" id="actions"><div class="wrap">
+      <div class="sec-title"><span class="pill">🎯 Nos priorités</span><h2>Les défis de notre temps</h2><p>Trois façons d’agir, un même cap : un développement inclusif, résilient et durable.</p></div>
+      <div class="prio-grid">${c.PRIORITIES.map(p => `<article class="pcard rv"><img src="${p.img}" alt="" loading="lazy"><div><span class="ico">${p.icon}</span><h3>${p.t}</h3><p>${p.d}</p></div></article>`).join('')}</div>
+    </div></section>
+
+    <section class="blk"><div class="wrap">
+      <div class="sec-title"><span class="pill">📰 Le blog</span><h2>Les dernières nouvelles du terrain</h2><p>Écrites et publiées par l’équipe, en quelques clics depuis l’espace admin.</p></div>
+      ${feat ? `<div class="pgrid">${post(feat, c, true)}${others.map(p => post(p, c)).join('')}</div>` : '<p>Aucun article publié.</p>'}
+      <p style="text-align:center;margin-top:50px"><a class="btn b" href="#/blog">Tout le blog →</a></p>
+    </div></section>
+
+    <section class="blk" id="equipe" style="padding-top:0"><div class="wrap">
+      <div class="sec-title"><span class="pill">🤝 L’équipe</span><h2>Ils agissent avec nous sur le terrain</h2></div>
+      <div class="polaroids">${c.TEAM.map(t => `<figure class="rv"><img src="${t.img}" alt="${t.n}" loading="lazy"><figcaption>${t.n}<small>${t.r}</small></figcaption></figure>`).join('')}
+        ${['g6', 'g2', 'g3'].map(k => `<figure class="rv"><img src="${c.IMG[k]}" alt="" loading="lazy"><figcaption>Sur le terrain<small>Bénin</small></figcaption></figure>`).join('')}</div>
+    </div></section>
+
+    <section class="blk engage" id="engager"><div class="wrap">
+      <div class="ebox rv"><span class="pill">💚 Faire un don</span><h3>Un geste pour aujourd’hui, un impact pour demain.</h3><p>Chaque contribution finance directement nos actions auprès des enfants et des communautés.</p>
+        <div class="amounts"><button data-amount>5 000 F</button><button data-amount class="on">10 000 F</button><button data-amount>25 000 F</button><button data-amount>Libre</button></div><a class="btn g" href="#/" data-scroll="contact">Je donne →</a></div>
+      <div class="ebox rv"><span class="pill">🙋 Devenir volontaire</span><h3>Parce que chaque geste compte.</h3><p>Étudiant·e, professionnel·le, retraité·e ou simplement motivé·e : il y a une place pour vous, sur le terrain ou à distance.</p><br><a class="btn b" href="#/" data-scroll="contact">Je rejoins l’équipe →</a></div>
+    </div></section>
+
+    <section class="blk faqc" id="contact"><div class="wrap">
+      <div><span class="pill">❓ FAQ</span><h2 style="font-size:52px;margin:18px 0 28px">Vos questions</h2>${c.FAQ.map(f => `<div class="faq-item"><button data-faq>${f[0]}</button><p>${f[1]}</p></div>`).join('')}</div>
+      <form class="contact" data-demo><h3>Dites-nous bonjour 👋</h3><input placeholder="Votre nom" required><input type="email" placeholder="Votre e-mail" required><select><option>Je veux être volontaire</option><option>Je veux être partenaire</option><option>Je veux faire un don</option><option>Autre</option></select><textarea rows="4" placeholder="Votre message"></textarea><button class="btn y">Envoyer →</button></form>
+    </div></section>`;
+  },
+
+  blog: (c, cat) => {
+    const list = c.posts.filter(p => !cat || p.cat === cat);
+    return `<section class="bhero"><div class="wrap"><span class="pill">📰 Le blog Impact-X</span><h1>Histoires de terrain</h1><p>Projets, formations, événements, recherche : tout ce qui fait bouger Impact-X.</p>
+      <div class="cats"><a href="#/blog" class="${!cat ? 'on' : ''}">Tout</a>${c.CATS.map(k => `<a href="#/blog/${encodeURIComponent(k)}" class="${cat === k ? 'on' : ''}">${k}</a>`).join('')}</div>
+      <input class="search" data-search placeholder="🔎  Rechercher un article…"></div></section>
+      <section class="blk"><div class="wrap">${list.length ? `<div class="pgrid">${list.map((p, i) => post(p, c, i === 0)).join('')}</div>` : '<p style="text-align:center;color:var(--muted)">Aucun article dans cette catégorie pour le moment.</p>'}</div></section>`;
+  },
+
+  post: (p, c) => {
+    const rel = c.posts.filter(x => x.id !== p.id).slice(0, 3);
+    return `<article><div class="ahead wrap"><span class="pill c-${c.esc(p.cat)}">${c.esc(p.cat)}</span><h1>${c.esc(p.title)}</h1><div class="meta">✍️ ${c.esc(p.author)} · 📅 ${c.fdate(p.date)} · ⏱ ${c.readTime(p.body)}${p.status !== 'published' ? ' · 🚧 Brouillon' : ''}</div></div>
+      <div class="acover"><img src="${c.esc(p.cover)}" alt=""></div><div class="prose">${p.body}</div>
+      <div class="share"><b>Partager :</b><a class="btn b" style="padding:8px 16px;font-size:14px" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(location.href)}" target="_blank" rel="noopener">Facebook</a><a class="btn g" style="padding:8px 16px;font-size:14px" href="https://wa.me/?text=${encodeURIComponent(p.title + ' ' + location.href)}" target="_blank" rel="noopener">WhatsApp</a><a class="btn w" style="padding:8px 16px;font-size:14px;margin-left:auto" href="#/blog">← Le blog</a></div></article>
+      ${rel.length ? `<section class="blk engage"><div class="wrap" style="display:block"><h2 style="font-size:48px;margin-bottom:30px">À lire aussi</h2><div class="pgrid">${rel.map(x => post(x, c)).join('')}</div></div></section>` : ''}`;
+  }
+};
+IX.boot();
+</script>
+</body>
+</html>
