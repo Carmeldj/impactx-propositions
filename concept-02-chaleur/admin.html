@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espace équipe — Administration Impact-X</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin">
+
+<div class="adm">
+  <aside class="aside" id="aside">
+    <a class="brand" href="index.html"><img src="../assets/img/logo.png" alt="Impact-X"></a>
+    <p class="ws">Espace équipe</p>
+    <nav class="anav" aria-label="Navigation administration">
+      <button class="on" data-goto="dash">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>
+        Vue d’ensemble
+      </button>
+      <button data-goto="articles">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        Journal <span class="count">34</span>
+      </button>
+      <button data-goto="medias">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 15-5-5L5 19"/></svg>
+        Photos <span class="count">128</span>
+      </button>
+      <button data-goto="campagnes">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9Z"/></svg>
+        Campagnes
+      </button>
+      <button data-goto="benevoles">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3 3 0 0 1 0 6M18 20a5 5 0 0 0-3-4.5"/></svg>
+        Bénévoles
+      </button>
+      <div class="sep"></div>
+      <button data-goto="reglages">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.5-2-3.4-2.3 1a7 7 0 0 0-1.7-1L14.5 3h-5l-.4 2.5a7 7 0 0 0-1.7 1l-2.3-1-2 3.4L5 11a7 7 0 0 0 0 2l-2 1.5 2 3.4 2.3-1a7 7 0 0 0 1.7 1l.4 2.5h5l.4-2.5a7 7 0 0 0 1.7-1l2.3 1 2-3.4L19 13c.1-.3.1-.7 0-1Z"/></svg>
+        Réglages
+      </button>
+    </nav>
+    <div class="bottom">
+      <a class="site" href="index.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 17 17 7M7 7h10v10"/></svg> Voir le site public</a>
+      <div class="user">
+        <span class="av">KA</span>
+        <span class="nm">Karim Agassou<span>Éditeur</span></span>
+        <a class="out" href="#" aria-label="Déconnexion"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h9"/></svg></a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="atop">
+      <div class="left">
+        <button class="icon-btn" id="asideBtn" aria-label="Menu" style="display:none">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <p class="crumb">Espace équipe <span>/</span> <b id="crumbNow">Vue d’ensemble</b></p>
+      </div>
+      <div class="right">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" placeholder="Rechercher…" aria-label="Rechercher">
+        </label>
+        <a class="btn btn-clay btn-sm" href="#" onclick="openEditor();return false;">Nouvel article
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </a>
+        <span class="av" style="width:36px;height:36px;border-radius:50%;background:var(--saffron);color:var(--cocoa);display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:.7rem">KA</span>
+      </div>
+    </div>
+
+    <!-- DASH -->
+    <section class="aview on" id="view-dash">
+      <div class="ahead">
+        <div>
+          <p style="font-family:var(--disp);font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:.3rem">Mercredi 9 décembre 2026</p>
+          <h1>Bonjour Karim 👋</h1>
+          <p>Les 3 derniers articles ont été lus 1 840 fois cette semaine. La campagne Noël est terminée à 100 %.</p>
+        </div>
+        <div class="acts">
+          <button class="btn btn-ghost btn-sm" data-goto="medias">Ajouter des photos</button>
+          <button class="btn btn-clay btn-sm" onclick="openEditor()">Écrire un article</button>
+        </div>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi"><div class="lb">Lectures (7 j)</div><div class="v">1 840</div><div class="d">↑ 18 % cette semaine</div></div>
+        <div class="kpi"><div class="lb">Articles en ligne</div><div class="v">34</div><div class="d">+ 2 ce mois</div></div>
+        <div class="kpi"><div class="lb">Dons reçus (déc.)</div><div class="v">2 450 €</div><div class="d">↑ 12 donateurs</div></div>
+        <div class="kpi"><div class="lb">Bénévoles actifs</div><div class="v">126</div><div class="d warn">4 candidatures à traiter</div></div>
+      </div>
+
+      <div class="dash-grid">
+        <div class="card">
+          <div class="card-h"><h2>Campagne « Sourire de Noël »</h2><span class="tag">Terminée</span></div>
+          <div class="donut-wrap">
+            <div class="donut"><div><b>100 %</b><span>de l’objectif</span></div></div>
+            <div style="flex:1;min-width:180px">
+              <div style="display:flex;justify-content:space-between;font-size:.78rem;margin-bottom:.3rem"><span>Dons collectés</span><b style="font-family:var(--disp)">4 820 €</b></div>
+              <div style="display:flex;justify-content:space-between;font-size:.78rem;margin-bottom:.3rem"><span>Enfants bénéficiaires</span><b style="font-family:var(--disp)">1 200</b></div>
+              <div style="display:flex;justify-content:space-between;font-size:.78rem;margin-bottom:.9rem"><span>Kits distribués</span><b style="font-family:var(--disp)">1 200</b></div>
+              <button class="btn btn-ghost btn-sm" onclick="gotoView('campagnes')">Gérer la campagne</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><h2>À publier</h2><a class="linkish" href="#" data-goto="articles">Voir</a></div>
+          <div class="draft-item" onclick="openEditor()"><img src="../assets/img/field-1.webp" alt=""><div><b>Protection sociale : cibler mieux</b><span>Brouillon · modifié il y a 2 h</span></div></div>
+          <div class="draft-item" onclick="openEditor()"><img src="../assets/img/noel.jpeg" alt=""><div><b>Sourire de Noël 2025</b><span>Brouillon · modifié hier</span></div></div>
+          <div class="draft-item" onclick="openEditor()"><img src="../assets/img/field-5.jpeg" alt=""><div><b>Éducation rurale : mesurer</b><span>Prêt · modifié lundi</span></div></div>
+          <button class="btn btn-clay btn-sm" style="width:100%;margin-top:.9rem" onclick="openEditor()">Nouvel article</button>
+        </div>
+
+        <div class="card" style="grid-column:1/-1">
+          <div class="card-h"><h2>Derniers articles du journal</h2><span class="tag">Mis à jour à l’instant</span></div>
+          <table class="tbl">
+            <thead><tr><th>Article</th><th>Catégorie</th><th>Statut</th><th>Date</th><th>Lectures</th><th></th></tr></thead>
+            <tbody>
+              <tr><td><div class="t-title"><img src="../assets/img/survey.png" alt=""><div><b>De la collecte à l’impact</b><span>/journal/collecte-impact</span></div></div></td><td>Terrain</td><td><span class="badge pub">En ligne</span></td><td>28 oct. 2025</td><td>1 248</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Modifier</a></td></tr>
+              <tr><td><div class="t-title"><img src="../assets/img/vol-1.jpeg" alt=""><div><b>La qualité des données</b><span>/journal/qualite-donnees</span></div></div></td><td>Recherche</td><td><span class="badge pub">En ligne</span></td><td>12 nov. 2025</td><td>986</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Modifier</a></td></tr>
+              <tr><td><div class="t-title"><img src="../assets/img/noel.jpeg" alt=""><div><b>Sourire de Noël 2025</b><span>/journal/sourire-noel-2025</span></div></div></td><td>Programmes</td><td><span class="badge draft">Brouillon</span></td><td>—</td><td>—</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Modifier</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTICLES -->
+    <section class="aview" id="view-articles">
+      <div class="ahead">
+        <div><h1>Le journal</h1><p>34 articles · 3 brouillons · 2 en relecture</p></div>
+        <div class="acts"><button class="btn btn-ghost btn-sm">Exporter</button><button class="btn btn-clay btn-sm" onclick="openEditor()">Nouvel article</button></div>
+      </div>
+      <div class="toolbar">
+        <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Titre, auteur, mot-clé…"></label>
+        <select class="select"><option>Toutes les catégories</option><option>Terrain</option><option>Recherche</option><option>Programmes</option><option>Équipe</option></select>
+        <div class="seg"><button class="on">Tous</button><button>En ligne</button><button>Brouillons</button></div>
+      </div>
+      <div class="tbl-wrap">
+        <div class="tbl-head"><h2>Tous les articles</h2><span class="tag">Tri : plus récents</span></div>
+        <table class="tbl">
+          <thead><tr><th>Titre</th><th>Catégorie</th><th>Auteur</th><th>Statut</th><th>Date</th><th>Lectures</th><th></th></tr></thead>
+          <tbody>
+            <tr><td><div class="t-title"><img src="../assets/img/survey.png" alt=""><div><b>De la collecte à l’impact : ce que 4 800 ménages nous ont appris</b><span>/journal/collecte-impact</span></div></div></td><td>Terrain</td><td>K. Agassou</td><td><span class="badge pub">En ligne</span></td><td>28 oct. 2025</td><td>1 248</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Modifier</a></td></tr>
+            <tr><td><div class="t-title"><img src="../assets/img/vol-1.jpeg" alt=""><div><b>La qualité des données commence par la collecte</b><span>/journal/qualite-donnees</span></div></div></td><td>Recherche</td><td>E. Lawal</td><td><span class="badge pub">En ligne</span></td><td>12 nov. 2025</td><td>986</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Modifier</a></td></tr>
+            <tr><td><div class="t-title"><img src="../assets/img/noel.jpeg" alt=""><div><b>Sourire de Noël 2025 : 1 200 enfants, un même espoir</b><span>/journal/sourire-noel-2025</span></div></div></td><td>Programmes</td><td>K. Taffa</td><td><span class="badge draft">Brouillon</span></td><td>—</td><td>—</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Modifier</a></td></tr>
+            <tr><td><div class="t-title"><img src="../assets/img/field-2.webp" alt=""><div><b>Ce que les aînés savent et que les questionnaires ne capturent pas</b><span>/journal/savoirs-aines</span></div></div></td><td>Terrain</td><td>J. Daga</td><td><span class="badge rev">Relecture</span></td><td>—</td><td>—</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Modifier</a></td></tr>
+            <tr><td><div class="t-title"><img src="../assets/img/community.png" alt=""><div><b>Impact-X renforce son ancrage en Afrique centrale</b><span>/journal/ancrage-afrique-centrale</span></div></div></td><td>Équipe</td><td>K. Agassou</td><td><span class="badge pub">En ligne</span></td><td>15 sept. 2025</td><td>742</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Modifier</a></td></tr>
+          </tbody>
+        </table>
+        <div class="pagi"><span>1–5 sur 34 articles</span><div class="pg"><button class="on">1</button><button>2</button><button>3</button><button>→</button></div></div>
+      </div>
+    </section>
+
+    <!-- EDITOR -->
+    <section class="aview" id="view-editor">
+      <div class="ed-bar">
+        <div class="l"><a href="#" onclick="gotoView('articles');return false;">← Journal</a><span class="save"><i></i> Enregistré à l’instant</span></div>
+        <div style="display:flex;gap:.5rem">
+          <button class="btn btn-ghost btn-sm">Aperçu</button>
+          <button class="btn btn-clay btn-sm" onclick="publish()">Publier</button>
+        </div>
+      </div>
+      <div class="ed-grid">
+        <div class="ed-main">
+          <span class="kicker" style="font-size:.65rem">Article du journal</span>
+          <input class="title" id="edTitle" placeholder="Titre de l’article…" value="De la collecte à l’impact : ce que 4 800 ménages nous ont appris" style="margin-top:.4rem">
+          <textarea class="dek" rows="2" placeholder="Le chapô, en deux phrases…">Trois enseignements de nos enquêtes 2025 pour mieux cibler les politiques de protection sociale.</textarea>
+
+          <div class="cover-drop" id="coverDrop">
+            <input type="file" accept="image/*" id="coverInput" aria-label="Image de couverture">
+            <div class="ph"><b>Ajouter une photo de couverture</b>Glissez une image ou cliquez · JPG, PNG, WebP</div>
+            <img id="coverPreview" alt="" hidden>
+            <span class="rc" id="coverName" hidden>Changer</span>
+          </div>
+
+          <div class="toolbar-ed" role="toolbar" aria-label="Mise en forme">
+            <button title="Gras" onclick="fmt('bold')"><b>B</b></button>
+            <button title="Italique" onclick="fmt('italic')"><i>I</i></button>
+            <button title="Titre" onclick="fmt('formatBlock','h3')">H2</button>
+            <button title="Citation" onclick="fmt('formatBlock','blockquote')">❝</button>
+            <span class="vl"></span>
+            <button title="Liste" onclick="fmt('insertUnorderedList')">☰</button>
+            <button title="Lien" onclick="makeLink()">↗</button>
+          </div>
+
+          <div class="body-ed" id="bodyEd" contenteditable="true">
+            <p>Sur le terrain, nous plaçons les communautés au cœur de la collecte. À travers des enquêtes rigoureuses et des outils numériques adaptés, nos équipes recueillent des informations fiables, au plus près des réalités locales.</p>
+            <h3>Trois enseignements</h3>
+            <p><b>1. Les données administratives ne disent pas tout.</b> Les registres sociaux oublient souvent les ménages les plus mobiles — précisément ceux que les programmes devraient atteindre.</p>
+            <p><b>2. La communauté est le meilleur filtre.</b> Les comités locaux ont signalé 18 % de ménages vulnérables absents des listes officielles.</p>
+            <blockquote>« Cibler mieux, ce n’est pas ajouter des critères : c’est écouter plus près. »</blockquote>
+            <p><b>3. La donnée doit revenir.</b> Chaque enquête se conclut par une restitution aux habitants. C’est la condition de la confiance.</p>
+          </div>
+          <p style="font-size:.7rem;color:var(--muted);margin-top:1rem">✍️ Pensez à ajouter une photo : les articles illustrés sont 2× plus lus.</p>
+        </div>
+
+        <aside class="ed-side">
+          <div class="panel">
+            <h3>Publication</h3>
+            <div class="field"><label for="edStatus">Statut</label><select id="edStatus"><option>Brouillon</option><option selected>Publié</option><option>En relecture</option></select></div>
+            <div class="field"><label for="edDate">Date</label><input id="edDate" type="date" value="2026-12-09"></div>
+            <div class="publish-row"><button class="btn btn-ghost btn-sm">Brouillon</button><button class="btn btn-clay btn-sm" onclick="publish()">Publier</button></div>
+          </div>
+          <div class="panel">
+            <h3>Organisation</h3>
+            <div class="field"><label for="edCat">Catégorie</label><select id="edCat"><option>Terrain</option><option>Recherche</option><option>Programmes</option><option>Équipe</option></select></div>
+            <div class="field"><label for="edAuthor">Auteur</label><select id="edAuthor"><option>Karim Agassou</option><option>Eunice Lawal</option><option>Justin Daga</option><option>Khadidja Taffa</option></select></div>
+            <div class="field"><label for="edTags">Mots-clés</label><input id="edTags" value="protection sociale, données, Bénin"><span class="hint">Séparés par des virgules</span></div>
+          </div>
+          <div class="panel">
+            <h3>Photos récentes</h3>
+            <div class="mini-grid">
+              <img src="../assets/img/survey.png" alt="" onclick="setCover(this)">
+              <img src="../assets/img/field-1.webp" alt="" onclick="setCover(this)">
+              <img src="../assets/img/noel.jpeg" alt="" onclick="setCover(this)">
+              <img src="../assets/img/field-2.webp" alt="" onclick="setCover(this)">
+              <img src="../assets/img/field-5.jpeg" alt="" onclick="setCover(this)">
+              <img src="../assets/img/vol-1.jpeg" alt="" onclick="setCover(this)">
+            </div>
+            <button class="btn btn-ghost btn-sm" style="width:100%;margin-top:.7rem" data-goto="medias">Ouvrir les photos</button>
+          </div>
+          <div class="panel">
+            <h3>Référencement</h3>
+            <div class="field"><label>Permalien</label><input value="collecte-impact"></div>
+            <p style="font-size:.66rem;color:var(--muted);line-height:1.5">impactx.org/journal/<b style="color:var(--cocoa)">collecte-impact</b></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MEDIA -->
+    <section class="aview" id="view-medias">
+      <div class="ahead">
+        <div><h1>Photos</h1><p>128 fichiers · optimisés pour le web · 42 Mo utilisés</p></div>
+        <div class="acts"><button class="btn btn-ghost btn-sm">Nouvel album</button></div>
+      </div>
+      <div class="toolbar">
+        <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Nom du fichier…"></label>
+        <select class="select"><option>Tous les albums</option><option>Terrain</option><option>Programmes</option><option>Équipe</option></select>
+      </div>
+      <div class="media-grid">
+        <label class="upload">
+          <input type="file" accept="image/*" id="mediaInput" aria-label="Importer des photos">
+          <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg></span>
+          <b>Importer des photos</b><span>JPG, PNG, WebP · glissez-déposez</span>
+        </label>
+        <div class="media-item"><img src="../assets/img/survey.png" alt=""><div class="meta2"><b>enquete-tablette.jpg</b><span>1,2 Mo</span></div><div class="use" onclick="copyName('enquete-tablette.jpg')">Copier le lien</div></div>
+        <div class="media-item"><img src="../assets/img/field-1.webp" alt=""><div class="meta2"><b>communaute-zou.webp</b><span>320 Ko</span></div><div class="use" onclick="copyName('communaute-zou.webp')">Copier le lien</div></div>
+        <div class="media-item"><img src="../assets/img/field-2.webp" alt=""><div class="meta2"><b>entretien-ainee.webp</b><span>280 Ko</span></div><div class="use" onclick="copyName('entretien-ainee.webp')">Copier le lien</div></div>
+        <div class="media-item"><img src="../assets/img/noel.jpeg" alt=""><div class="meta2"><b>sourire-noel-2025.jpg</b><span>640 Ko</span></div><div class="use" onclick="copyName('sourire-noel-2025.jpg')">Copier le lien</div></div>
+        <div class="media-item"><img src="../assets/img/community.png" alt=""><div class="meta2"><b>equipe-impactx.jpg</b><span>2,1 Mo</span></div><div class="use" onclick="copyName('equipe-impactx.jpg')">Copier le lien</div></div>
+        <div class="media-item"><img src="../assets/img/field-3.jpeg" alt=""><div class="meta2"><b>terrain-benin.jpg</b><span>410 Ko</span></div><div class="use" onclick="copyName('terrain-benin.jpg')">Copier le lien</div></div>
+        <div class="media-item"><img src="../assets/img/vol-1.jpeg" alt=""><div class="meta2"><b>entretien-communaute.jpg</b><span>260 Ko</span></div><div class="use" onclick="copyName('entretien-communaute.jpg')">Copier le lien</div></div>
+        <div class="media-item"><img src="../assets/img/field-5.jpeg" alt=""><div class="meta2"><b>ecole-rurale.jpg</b><span>290 Ko</span></div><div class="use" onclick="copyName('ecole-rurale.jpg')">Copier le lien</div></div>
+      </div>
+    </section>
+
+    <section class="aview" id="view-campagnes">
+      <div class="ahead"><div><h1>Campagnes</h1><p>Suivez les collectes et mettez à jour les objectifs.</p></div><button class="btn btn-clay btn-sm" onclick="toast('Campagne créée (démo).')">Nouvelle campagne</button></div>
+      <div class="dash-grid">
+        <div class="card">
+          <div class="card-h"><h2>Sourire de Noël 2025</h2><span class="badge pub">Terminée</span></div>
+          <div class="progress"><i style="width:100%"></i></div>
+          <div class="prow"><span>4 820 € collectés</span><b>Objectif atteint</b></div>
+          <div class="progress" style="margin-top:1rem"><i style="width:78%;background:var(--saffron)"></i></div>
+          <div class="prow"><span>1 200 kits distribués</span><b>sur 1 200</b></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h2>École &amp; eau — Zou</h2><span class="badge rev">En cours</span></div>
+          <div class="progress"><i style="width:40%"></i></div>
+          <div class="prow"><span>3 200 € collectés</span><b>40 %</b></div>
+          <div style="display:flex;gap:.4rem;margin-top:1rem"><input class="select" style="flex:1" value="8 000 €" aria-label="Objectif"><button class="btn btn-ghost btn-sm" onclick="toast('Objectif mis à jour (démo).')">Mettre à jour</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aview" id="view-benevoles">
+      <div class="ahead"><div><h1>Bénévoles</h1><p>126 actifs · 4 candidatures en attente</p></div><button class="btn btn-ghost btn-sm">Exporter</button></div>
+      <div class="tbl-wrap">
+        <table class="tbl"><thead><tr><th>Nom</th><th>Rôle</th><th>Disponibilité</th><th>Statut</th></tr></thead><tbody>
+          <tr><td><b>Karim Agassou</b></td><td>Collecte de données</td><td>Terrain · Bénin</td><td><span class="badge pub">Actif</span></td></tr>
+          <tr><td><b>Eunice Lawal</b></td><td>Recherche</td><td>À distance</td><td><span class="badge pub">Actif</span></td></tr>
+          <tr><td><b>Justin Daga</b></td><td>Logistique terrain</td><td>Terrain · Zou</td><td><span class="badge pub">Actif</span></td></tr>
+          <tr><td><b>Khadidja Taffa</b></td><td>Communication</td><td>À distance</td><td><span class="badge rev">À valider</span></td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section class="aview" id="view-reglages">
+      <div class="ahead"><div><h1>Réglages</h1><p>Identité du site, réseaux et dons.</p></div><button class="btn btn-clay btn-sm" onclick="toast('Réglages enregistrés (démo).')">Enregistrer</button></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:900px">
+        <div class="panel"><h3>Identité</h3>
+          <div class="field"><label>Nom du site</label><input value="Impact-X — Action for Innovation & Impact"></div>
+          <div class="field"><label>Phrase d’accroche</label><input value="Ensemble, faisons éclore le potentiel de chaque communauté."></div>
+          <div class="field"><label>Langue</label><select><option>Français</option><option>English</option></select></div>
+        </div>
+        <div class="panel"><h3>Contact &amp; dons</h3>
+          <div class="field"><label>Email public</label><input value="contact@impactx.org"></div>
+          <div class="field"><label>Facebook</label><input value="facebook.com/p/Impact-x-61585232221682"></div>
+          <div class="field"><label>Lien de don</label><input value="impactx.org/don"></div>
+        </div>
+        <div class="panel" style="grid-column:1/-1"><h3>Message de la page d’accueil</h3>
+          <div class="field"><label>Titre</label><input value="Ensemble, faisons éclore le potentiel de chaque communauté."></div>
+          <div class="field"><label>Texte</label><textarea rows="3">Recherche, données et action humanitaire : nous transformons les défis du terrain en solutions concrètes, durables et portées par les communautés elles-mêmes.</textarea></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>
+  <span id="toastMsg">Article publié.</span>
+</div>
+
+<script src="app.js"></script>
+<script>
+  const viewIds = {dash:'Vue d’ensemble', articles:'Journal', editor:'Rédiger un article', medias:'Photos', campagnes:'Campagnes', benevoles:'Bénévoles', reglages:'Réglages'};
+  function gotoView(id){
+    document.querySelectorAll('.aview').forEach(v=>v.classList.remove('on'));
+    const v=document.getElementById('view-'+id); if(v) v.classList.add('on');
+    document.querySelectorAll('.anav button').forEach(b=>b.classList.toggle('on', b.dataset.goto===id));
+    document.getElementById('crumbNow').textContent = viewIds[id]||'';
+    window.scrollTo({top:0,behavior:'instant'});
+    document.getElementById('aside').classList.remove('open');
+  }
+  document.querySelectorAll('[data-goto]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();gotoView(el.dataset.goto);}));
+  function openEditor(){ gotoView('editor'); document.getElementById('edTitle').focus(); }
+  function fmt(cmd,val){ document.getElementById('bodyEd').focus(); document.execCommand(cmd,false,val||null); }
+  function makeLink(){ const u=prompt('Adresse du lien :','https://'); if(u) document.execCommand('createLink',false,u); }
+  function publish(){ document.getElementById('edStatus').value='Publié'; toast('Article publié — il est en ligne sur le journal.'); }
+
+  const coverInput=document.getElementById('coverInput');
+  coverInput.addEventListener('change',e=>{
+    const f=e.target.files[0]; if(!f) return;
+    const r=new FileReader();
+    r.onload=ev=>{ const img=document.getElementById('coverPreview'); img.src=ev.target.result; img.hidden=false;
+      const nm=document.getElementById('coverName'); nm.hidden=false; nm.textContent='Changer'; };
+    r.readAsDataURL(f);
+  });
+  function setCover(el){
+    const img=document.getElementById('coverPreview'); img.src=el.src; img.hidden=false;
+    document.getElementById('coverName').hidden=false; toast('Photo de couverture mise à jour.');
+  }
+  function copyName(name){ navigator.clipboard?.writeText(name); toast('Lien copié : '+name); }
+
+  const asideBtn=document.getElementById('asideBtn');
+  if(window.matchMedia('(max-width:900px)').matches){
+    asideBtn.style.display='grid';
+    asideBtn.addEventListener('click',()=>document.getElementById('aside').classList.toggle('open'));
+  }
+</script>
+</body>
+</html>

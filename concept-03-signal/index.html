@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impact-X — L’impact, mesuré. Les preuves, partagées.</title>
+  <meta name="description" content="Impact-X : recherche appliquée, données et innovation sociale en Afrique de l’Ouest et centrale.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html"><img src="../assets/img/logo.png" alt="Impact-X"></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#" class="active">Mission</a>
+      <a href="#">Recherche</a>
+      <a href="#">Projets</a>
+      <a href="blog.html">Journal</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-lime btn-sm" href="#">Faire un don
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="burger" aria-label="Ouvrir le menu" onclick="document.getElementById('drawer').classList.add('on')"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" style="position:fixed;inset:0;z-index:150;background:var(--bg);padding:1.2rem;display:none;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem">
+    <img src="../assets/img/logo.png" alt="Impact-X" style="height:38px;width:auto;filter:brightness(0) invert(1)">
+    <button class="btn btn-ghost btn-sm" onclick="document.getElementById('drawer').classList.remove('on')">Fermer</button>
+  </div>
+  <nav style="display:flex;flex-direction:column">
+    <a href="#" style="font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;padding:.9rem 0;border-bottom:1px solid var(--line)">Mission</a>
+    <a href="#" style="font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;padding:.9rem 0;border-bottom:1px solid var(--line)">Recherche</a>
+    <a href="#" style="font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;padding:.9rem 0;border-bottom:1px solid var(--line)">Projets</a>
+    <a href="blog.html" style="font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;padding:.9rem 0;border-bottom:1px solid var(--line)">Journal</a>
+    <a href="#" style="font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;padding:.9rem 0;border-bottom:1px solid var(--line)">Contact</a>
+  </nav>
+  <a class="btn btn-lime" href="#" style="margin-top:1.5rem">Faire un don</a>
+</div>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="label">ONG · Recherche &amp; données · Bénin</p>
+        <h1>L’impact ne se raconte pas.<br><span class="lime">Il se mesure.</span></h1>
+        <p class="hero-sub">Impact-X relie la rigueur scientifique, l’innovation numérique et l’action humanitaire pour transformer les données de terrain en décisions qui changent des vies.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lime" href="#">Explorer nos travaux
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#">Notre méthode</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>12+</b><span>Projets menés</span></div>
+          <div><b>10</b><span>Pays couverts</span></div>
+          <div><b>4 800</b><span>Ménages enquêtés</span></div>
+          <div><b>120+</b><span>Experts &amp; volontaires</span></div>
+        </div>
+      </div>
+
+      <div class="console" aria-label="Aperçu des données de terrain">
+        <div class="c-top"><span class="c-live"><i></i> Live</span><span>Terrain_2025 / dataset</span><span>v.2.4</span></div>
+        <div class="c-body">
+          <div class="c-big">
+            <div class="n">4 800<small>ménages</small></div>
+            <span class="up">+12,4 % vs 2024</span>
+          </div>
+          <svg class="c-chart" viewBox="0 0 340 86" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#D8FF4F" stop-opacity=".28"/>
+                <stop offset="100%" stop-color="#D8FF4F" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M0 74 L28 66 L56 69 L84 58 L112 61 L140 48 L168 52 L196 40 L224 44 L252 28 L280 33 L308 20 L340 26 L340 86 L0 86 Z" fill="url(#g1)"/>
+            <path d="M0 74 L28 66 L56 69 L84 58 L112 61 L140 48 L168 52 L196 40 L224 44 L252 28 L280 33 L308 20 L340 26" fill="none" stroke="#D8FF4F" stroke-width="1.5"/>
+            <circle cx="308" cy="20" r="3" fill="#D8FF4F"/>
+          </svg>
+          <div class="c-rows">
+            <div class="c-row"><span>Bénin</span><span>1 920</span><span class="bar"><i style="width:82%"></i></span></div>
+            <div class="c-row"><span>Côte d’Ivoire</span><span>1 140</span><span class="bar"><i style="width:58%"></i></span></div>
+            <div class="c-row"><span>RD Congo</span><span>760</span><span class="bar"><i style="width:39%"></i></span></div>
+          </div>
+        </div>
+        <div class="c-foot"><span>Dernière synchronisation <b>09:41 UTC</b></span><span>10 pays · 36 enquêteurs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-label="Pays d’intervention">
+    <div class="ticker-track">
+      <span>Bénin</span><span>Côte d’Ivoire</span><span>Mali</span><span>Niger</span><span>Guinée</span><span>RDC</span><span>Cameroun</span><span>Tchad</span><span>RCA</span><span>Madagascar</span>
+      <span>Bénin</span><span>Côte d’Ivoire</span><span>Mali</span><span>Niger</span><span>Guinée</span><span>RDC</span><span>Cameroun</span><span>Tchad</span><span>RCA</span><span>Madagascar</span>
+    </div>
+  </div>
+
+  <!-- APPROACH -->
+  <section class="section">
+    <div class="wrap approach">
+      <div class="frame">
+        <img src="../assets/img/survey.png" alt="Enquêtrice Impact-X collectant des données sur tablette">
+        <span class="tag"><b>01</b> · Collecte numérique · Zou, Bénin</span>
+      </div>
+      <div>
+        <p class="label">Notre méthode</p>
+        <h2>Des preuves, pas des impressions.</h2>
+        <p>Chaque projet suit le même protocole : écouter, mesurer, agir, restituer. C’est ce cycle qui garantit des résultats vérifiables — et une confiance durable avec les communautés.</p>
+        <ol class="proto-list">
+          <li><b>01</b><div>Écouter<span>Entretiens qualitatifs et diagnostic participatif avec les habitants.</span></div></li>
+          <li><b>02</b><div>Mesurer<span>Enquêtes numériques, échantillonnage rigoureux, contrôle qualité.</span></div></li>
+          <li><b>03</b><div>Agir<span>Programmes co-construits, testés et ajustés sur le terrain.</span></div></li>
+          <li><b>04</b><div>Restituer<span>Résultats rendus publics et restitués aux communautés.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- AXES -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Axes de travail</p>
+          <h2>Quatre domaines, <em>une exigence de preuve.</em></h2>
+        </div>
+        <span class="count">04 axes · 12 projets actifs</span>
+      </div>
+      <div class="axes">
+        <a class="axe" href="#">
+          <span class="no">01 / RECHERCHE</span>
+          <h3>Recherche, données &amp; évaluation d’impact</h3>
+          <p>Enquêtes, analyse statistique et évaluation de politiques publiques pour des décisions fondées sur des preuves.</p>
+          <span class="go">Explorer l’axe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </a>
+        <a class="axe" href="#">
+          <span class="no">02 / PROTECTION</span>
+          <h3>Protection sociale &amp; équité</h3>
+          <p>Filets sociaux, ciblage des populations vulnérables et inclusion économique, mesurés à chaque étape.</p>
+          <span class="go">Explorer l’axe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </a>
+        <a class="axe" href="#">
+          <span class="no">03 / INNOVATION</span>
+          <h3>Innovation &amp; technologie</h3>
+          <p>IA, collecte mobile et plateformes de données accessibles, conçues pour les réalités locales.</p>
+          <span class="go">Explorer l’axe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </a>
+        <a class="axe" href="#">
+          <span class="no">04 / COMMUNAUTÉS</span>
+          <h3>Communautés &amp; alliances</h3>
+          <p>Savoirs locaux, partenariats et renforcement des capacités pour un impact qui survit aux projets.</p>
+          <span class="go">Explorer l’axe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Projets</p>
+          <h2>Sur le terrain, <em>en ce moment.</em></h2>
+        </div>
+        <a class="link-arrow" href="#">Tous les projets
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+      <div class="rows">
+        <a class="row" href="#">
+          <span class="idx">01</span>
+          <h3>Enquête protection sociale — 4 800 ménages</h3>
+          <span class="country">Bénin · Togo</span>
+          <div class="prog-wrap"><span class="pct">65 %</span><span class="prog"><i style="width:65%"></i></span></div>
+          <span class="state live">En cours</span>
+          <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+        <a class="row" href="#">
+          <span class="idx">02</span>
+          <h3>Sourire de Noël 2025 — 1 200 enfants</h3>
+          <span class="country">Bénin</span>
+          <div class="prog-wrap"><span class="pct">100 %</span><span class="prog"><i style="width:100%"></i></span></div>
+          <span class="state done">Terminé</span>
+          <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+        <a class="row" href="#">
+          <span class="idx">03</span>
+          <h3>École &amp; eau potable — 3 villages</h3>
+          <span class="country">Zou, Bénin</span>
+          <div class="prog-wrap"><span class="pct">40 %</span><span class="prog"><i style="width:40%"></i></span></div>
+          <span class="state">À financer</span>
+          <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+        <a class="row" href="#">
+          <span class="idx">04</span>
+          <h3>Registre social numérique — pilote</h3>
+          <span class="country">Côte d’Ivoire</span>
+          <div class="prog-wrap"><span class="pct">25 %</span><span class="prog"><i style="width:25%"></i></span></div>
+          <span class="state live">En cours</span>
+          <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Journal</p>
+          <h2>Notes de terrain <em>&amp; résultats.</em></h2>
+        </div>
+        <a class="link-arrow" href="blog.html">Tout lire
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+      <div class="jlist">
+        <a class="jitem" href="blog.html">
+          <span class="date">28.10<br>2025</span>
+          <span class="cat">Terrain</span>
+          <h3>De la collecte à l’impact : ce que 4 800 ménages nous ont appris</h3>
+          <span class="read">8 min</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+        <a class="jitem" href="blog.html">
+          <span class="date">12.11<br>2025</span>
+          <span class="cat">Méthodes</span>
+          <h3>La qualité des données commence par la qualité de la collecte</h3>
+          <span class="read">6 min</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+        <a class="jitem" href="blog.html">
+          <span class="date">03.11<br>2025</span>
+          <span class="cat">Terrain</span>
+          <h3>Ce que les aînés savent et que les questionnaires ne capturent pas</h3>
+          <span class="read">7 min</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+        <a class="jitem" href="blog.html">
+          <span class="date">20.12<br>2025</span>
+          <span class="cat">Programmes</span>
+          <h3>Sourire de Noël 2025 : 1 200 enfants, un même espoir</h3>
+          <span class="read">5 min</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap cta-in">
+      <div>
+        <p class="mono">Soutenir la recherche-action</p>
+        <h2>Un geste. Des preuves.<br>Un impact mesurable.</h2>
+        <p>Votre soutien finance la collecte, l’analyse et la restitution des données — les trois étapes sans lesquelles aucune politique publique ne peut vraiment fonctionner.</p>
+      </div>
+      <div class="side">
+        <a class="btn btn-dark" href="#">Faire un don
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-line" href="#">Devenir partenaire</a>
+        <p class="fine">Paiement sécurisé · reçu disponible</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="../assets/img/logo.png" alt="Impact-X"></a>
+        <p class="about">Action for Innovation &amp; Impact. Nous transformons les données en connaissances, les connaissances en solutions, les solutions en impact durable.</p>
+        <p class="mono" style="color:var(--dim);margin-top:1rem;font-size:.55rem">Abomey-Calavi · Bénin · 6°24’N 2°21’E</p>
+      </div>
+      <div><h4>Organisation</h4><ul><li><a href="#">Mission</a></li><li><a href="#">Recherche</a></li><li><a href="#">Équipe</a></li><li><a href="#">Partenaires</a></li></ul></div>
+      <div><h4>Agir</h4><ul><li><a href="#">Faire un don</a></li><li><a href="#">Devenir volontaire</a></li><li><a href="#">Devenir partenaire</a></li><li><a href="#">Appels à projets</a></li></ul></div>
+      <div>
+        <h4>Veille &amp; publications</h4>
+        <p style="font-size:.78rem;color:var(--muted);line-height:1.55">Un email par mois : résultats, méthodes et notes de terrain.</p>
+        <form class="news" onsubmit="event.preventDefault();this.reset();alert('Merci — inscription enregistrée (démo).')">
+          <input type="email" placeholder="votre@email.org" aria-label="Email" required>
+          <button aria-label="S’inscrire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+        <p class="mono" style="color:var(--dim);margin-top:.8rem;font-size:.5rem">Chiffrement TLS · aucune revente de données</p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Impact-X — Tous droits réservés</span>
+      <span><a href="#">Confidentialité</a> · <a href="#">Mentions légales</a> · <a href="admin.html">Console</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="proto">
+  <b>Concept 03/03</b><span class="lbl">Signal</span>
+  <a href="../index.html">Toutes</a>
+  <a href="../concept-01-institut/index.html">01</a>
+  <a href="../concept-02-chaleur/index.html">02</a>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

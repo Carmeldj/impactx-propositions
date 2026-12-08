@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impact-X — Ensemble, faisons éclore le potentiel</title>
+  <meta name="description" content="Impact-X agit avec les communautés d’Afrique de l’Ouest et centrale : recherche, données, protection sociale et innovation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html"><img src="../assets/img/logo.png" alt="Impact-X"></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#" class="active">Notre mission</a>
+      <a href="#">Projets</a>
+      <a href="blog.html">Le journal</a>
+      <a href="#">S’engager</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-clay btn-sm" href="#">Faire un don
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9Z"/></svg>
+      </a>
+      <button class="burger" aria-label="Ouvrir le menu" onclick="document.getElementById('drawer').classList.add('on')"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" style="position:fixed;inset:0;z-index:150;background:var(--cream);padding:1.2rem;display:none;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem">
+    <img src="../assets/img/logo.png" alt="Impact-X" style="height:44px;width:auto">
+    <button class="btn btn-ghost btn-sm" onclick="document.getElementById('drawer').classList.remove('on')">Fermer</button>
+  </div>
+  <nav style="display:flex;flex-direction:column">
+    <a href="#" style="font-family:var(--disp);font-weight:700;font-size:1.6rem;padding:.7rem 0;border-bottom:1px solid var(--line)">Notre mission</a>
+    <a href="#" style="font-family:var(--disp);font-weight:700;font-size:1.6rem;padding:.7rem 0;border-bottom:1px solid var(--line)">Projets</a>
+    <a href="blog.html" style="font-family:var(--disp);font-weight:700;font-size:1.6rem;padding:.7rem 0;border-bottom:1px solid var(--line)">Le journal</a>
+    <a href="#" style="font-family:var(--disp);font-weight:700;font-size:1.6rem;padding:.7rem 0;border-bottom:1px solid var(--line)">S’engager</a>
+    <a href="#" style="font-family:var(--disp);font-weight:700;font-size:1.6rem;padding:.7rem 0;border-bottom:1px solid var(--line)">Contact</a>
+  </nav>
+  <a class="btn btn-clay" href="#" style="margin-top:1.5rem">Faire un don</a>
+</div>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="kicker">Action for Innovation &amp; Impact</p>
+          <h1 style="margin-top:1rem">Ensemble, faisons <span class="hl">éclore<svg viewBox="0 0 200 22" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16C50 6 150 4 196 12" fill="none" stroke="#F2A93B" stroke-width="7" stroke-linecap="round"/></svg></span> le potentiel de chaque communauté.</h1>
+          <p class="lead">Recherche, données et action humanitaire : nous transformons les défis du terrain en solutions concrètes, durables et portées par les communautés elles-mêmes.</p>
+          <div class="hero-actions">
+            <a class="btn btn-clay" href="#">Découvrir nos actions
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#">Devenir bénévole</a>
+          </div>
+          <div class="hero-note">
+            <div class="avs">
+              <span style="background-image:url('../assets/img/vol-1.jpeg')"></span>
+              <span style="background-image:url('../assets/img/community.png')"></span>
+              <span style="background-image:url('../assets/img/vol-2.jpeg')"></span>
+              <span style="background:var(--saffron);display:grid;place-items:center;font-family:var(--disp);font-size:.6rem;font-weight:700;color:var(--cocoa)">+120</span>
+            </div>
+            <span class="hand">Déjà 120 volontaires à nos côtés !</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo">
+            <img src="../assets/img/survey.png" alt="Enquêtrice Impact-X auprès d’une communauté au Bénin">
+            <span class="hero-tag"><i></i> Collecte de données · Zou, Bénin</span>
+          </div>
+          <div class="hero-mini"><img src="../assets/img/field-4.jpeg" alt="Enfants dans une salle de classe"></div>
+          <div class="hero-badge"><div>Depuis<b>2019</b>sur le terrain</div></div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="n">12<sup>+</sup></div><div class="l">Projets menés</div><div class="s">Humanitaire &amp; recherche</div></div>
+        <div class="stat"><div class="n">10</div><div class="l">Pays d’intervention</div><div class="s">Afrique de l’Ouest &amp; centrale</div></div>
+        <div class="stat"><div class="n">4 800</div><div class="l">Ménages enquêtés</div><div class="s">Données de terrain 2025</div></div>
+        <div class="stat"><div class="n">120<sup>+</sup></div><div class="l">Volontaires &amp; experts</div><div class="s">Un réseau engagé</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap approach">
+      <div class="media">
+        <img src="../assets/img/field-2.webp" alt="Entretien avec une aînée dans un village">
+        <div class="sticker"><b>10</b><span>pays d’action</span></div>
+      </div>
+      <div>
+        <p class="kicker">Notre approche</p>
+        <h2>Comprendre avec les communautés. Agir pour de vrai.</h2>
+        <p>Nous ne venons pas avec des réponses toutes faites. Nous écoutons, mesurons, testons — puis nous construisons avec les habitants, les institutions et les partenaires locaux.</p>
+        <div class="checks">
+          <div class="check">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg></span>
+            <div><b>Des données qui éclairent</b><span>Collecte numérique, analyse rigoureuse, restitution aux communautés.</span></div>
+          </div>
+          <div class="check">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg></span>
+            <div><b>Des projets co-construits</b><span>Chaque programme associe les bénéficiaires dès sa conception.</span></div>
+          </div>
+          <div class="check">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg></span>
+            <div><b>Un impact mesuré</b><span>Suivi, évaluation et reddition de comptes à chaque étape.</span></div>
+          </div>
+        </div>
+        <div style="margin-top:1.7rem"><a class="btn btn-dark" href="#">Notre mission en détail
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AXES -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Ce que nous faisons</p>
+          <h2 style="margin-top:.6rem">Trois façons d’agir, <em>une même conviction.</em></h2>
+        </div>
+        <p class="side">Innover, protéger, transmettre : nos programmes se renforcent les uns les autres pour un impact qui dure.</p>
+      </div>
+      <div class="axes">
+        <a class="axe a1" href="#">
+          <div class="top">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></span>
+            <span class="no">01</span>
+          </div>
+          <h3>Recherche, données &amp; impact</h3>
+          <p>Enquêtes, évaluation d’impact et analyse de politiques publiques pour des décisions fondées sur des preuves.</p>
+          <span class="more">Explorer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="axe a2" href="#">
+          <div class="top">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-8-4.6-8-10a5 5 0 0 1 8-3.5A5 5 0 0 1 20 11c0 5.4-8 10-8 10Z"/></svg></span>
+            <span class="no">02</span>
+          </div>
+          <h3>Protection sociale &amp; équité</h3>
+          <p>Filets sociaux, ciblage plus juste, inclusion économique : protéger les plus vulnérables, durablement.</p>
+          <span class="more">Explorer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="axe a3" href="#">
+          <div class="top">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h.01M15 9h.01M9 15h6"/></svg></span>
+            <span class="no">03</span>
+          </div>
+          <h3>Innovation &amp; technologie</h3>
+          <p>IA, collecte mobile et outils numériques accessibles, pensés pour les réalités locales.</p>
+          <span class="more">Explorer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Sur le terrain</p>
+          <h2 style="margin-top:.6rem">Nos projets <em>en cours.</em></h2>
+        </div>
+        <a class="arrow-link" href="#">Tous les projets
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+      <div class="proj-scroll">
+        <article class="proj">
+          <div class="img"><img src="../assets/img/noel.jpeg" alt="Sourire de Noël 2025"><span class="country">Bénin</span></div>
+          <div class="body">
+            <h3>Sourire de Noël 2025</h3>
+            <p>Cadeaux, kits essentiels et activités éducatives pour 1 200 enfants défavorisés.</p>
+            <div class="bar"><i style="width:100%"></i></div>
+            <div class="pmeta"><span><b>100 %</b> financé</span><span>Terminé</span></div>
+          </div>
+        </article>
+        <article class="proj">
+          <div class="img"><img src="../assets/img/survey.png" alt="Enquête protection sociale"><span class="country">Bénin · Togo</span></div>
+          <div class="body">
+            <h3>Protection sociale, ciblage juste</h3>
+            <p>Une enquête auprès de 4 800 ménages pour améliorer les registres sociaux.</p>
+            <div class="bar"><i style="width:65%"></i></div>
+            <div class="pmeta"><span><b>65 %</b> réalisé</span><span>En cours</span></div>
+          </div>
+        </article>
+        <article class="proj">
+          <div class="img"><img src="../assets/img/field-3.jpeg" alt="Projet eau et école"><span class="country">Zou, Bénin</span></div>
+          <div class="body">
+            <h3>École &amp; eau potable</h3>
+            <p>Réhabiliter les points d’eau et les salles de classe de trois villages partenaires.</p>
+            <div class="bar"><i style="width:40%"></i></div>
+            <div class="pmeta"><span><b>40 %</b> financé</span><span>Appel aux dons</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAMPAIGN -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="campaign">
+        <div class="campaign-in">
+          <div class="copy">
+            <p class="kicker" style="color:var(--saffron)">Campagne solidaire</p>
+            <h2>Un sourire aujourd’hui. <em>Un avenir demain.</em></h2>
+            <p>Votre don finance des kits scolaires, des repas et des activités éducatives pour les enfants des communautés les plus fragiles du Bénin.</p>
+            <div class="donate-chips">
+              <button class="dchip on">5 000 FCFA</button>
+              <button class="dchip">10 000 FCFA</button>
+              <button class="dchip">25 000 FCFA</button>
+              <button class="dchip">Montant libre</button>
+            </div>
+            <a class="btn btn-cream" href="#">Faire un don maintenant
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9Z"/></svg>
+            </a>
+            <p class="fine">Paiement sécurisé · Reçu de don disponible · 100 % affecté au programme</p>
+          </div>
+          <div class="img">
+            <img src="../assets/img/noel.jpeg" alt="Distribution de cadeaux aux enfants">
+            <span class="note">Ensemble, on va plus loin !</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Le journal</p>
+          <h2 style="margin-top:.6rem">Des nouvelles <em>du terrain.</em></h2>
+        </div>
+        <a class="arrow-link" href="blog.html">Tous les articles
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+      <div class="journal">
+        <a class="post" href="blog.html">
+          <div class="img"><img src="../assets/img/field-1.webp" alt="Communauté au Bénin"></div>
+          <div class="body">
+            <span class="cat">Terrain</span>
+            <h3>De la collecte à l’impact : ce que 4 800 ménages nous ont appris</h3>
+            <p>Trois enseignements pour mieux cibler les politiques de protection sociale.</p>
+            <div class="pfoot"><span>28 oct. 2025 · 8 min</span><span class="rd">Lire →</span></div>
+          </div>
+        </a>
+        <a class="post" href="blog.html">
+          <div class="img"><img src="../assets/img/vol-1.jpeg" alt="Enquêtrice sur le terrain"></div>
+          <div class="body">
+            <span class="cat">Méthodes</span>
+            <h3>La qualité des données commence par la qualité de la collecte</h3>
+            <p>Comment nous formons et accompagnons nos enquêteurs, du protocole au contrôle qualité.</p>
+            <div class="pfoot"><span>12 nov. 2025 · 6 min</span><span class="rd">Lire →</span></div>
+          </div>
+        </a>
+        <a class="post" href="blog.html">
+          <div class="img"><img src="../assets/img/field-5.jpeg" alt="Classe rurale"></div>
+          <div class="body">
+            <span class="cat">Éducation</span>
+            <h3>Éducation en zone rurale : mesurer ce qui compte vraiment</h3>
+            <p>Au-delà des taux de scolarisation, ce que révèlent nos indicateurs de qualité.</p>
+            <div class="pfoot"><span>03 oct. 2025 · 6 min</span><span class="rd">Lire →</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Ils agissent avec nous</p>
+          <h2 style="margin-top:.6rem">Des visages, <em>des engagements.</em></h2>
+        </div>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <p class="q">J’ai appris à écouter avant de compter. Sur le terrain, chaque donnée a un visage.</p>
+          <div class="who"><span class="av">KA</span><div><b>Karim Agassou</b><span>Volontaire · collecte de données</span></div></div>
+        </div>
+        <div class="quote">
+          <p class="q">Voir les communautés s’approprier les résultats, c’est ça le vrai impact pour moi.</p>
+          <div class="who"><span class="av" style="background:#E7EDDF">EL</span><div><b>Eunice Lawal</b><span>Volontaire · recherche</span></div></div>
+        </div>
+        <div class="quote">
+          <p class="q">Impact-X m’a donné les outils pour transformer ma motivation en action utile.</p>
+          <div class="who"><span class="av" style="background:#F7DED2">JD</span><div><b>Justin Daga</b><span>Volontaire · terrain</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="join">
+        <div class="join-in">
+          <div class="copy">
+            <p class="kicker" style="color:rgba(255,255,255,.75)">Rejoindre l’aventure</p>
+            <h2 style="margin-top:.7rem">Il y a une place pour vous chez Impact-X.</h2>
+            <p>Étudiant·e, professionnel·le, retraité·e ou expert·e : contribuez sur le terrain ou à distance, selon votre disponibilité.</p>
+            <div class="acts">
+              <a class="btn btn-cream" href="#">Devenir bénévole
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn" href="#" style="border-color:rgba(255,255,255,.5);color:#fff">Devenir partenaire</a>
+            </div>
+          </div>
+          <div class="img"><img src="../assets/img/vol-2.jpeg" alt="Communauté réunie"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-grid">
+      <div>
+        <img src="../assets/img/logo.png" alt="Impact-X">
+        <p class="about">Nous construisons un changement durable avec celles et ceux qui vivent les défis du quotidien.</p>
+        <p style="margin-top:1rem;font-family:var(--hand);font-size:1.3rem;color:var(--saffron)">Chaque geste compte !</p>
+      </div>
+      <div><h4>Organisation</h4><ul><li><a href="#">Notre mission</a></li><li><a href="#">Notre équipe</a></li><li><a href="#">Partenaires</a></li><li><a href="#">Rapports</a></li></ul></div>
+      <div><h4>S’engager</h4><ul><li><a href="#">Faire un don</a></li><li><a href="#">Devenir bénévole</a></li><li><a href="#">Devenir partenaire</a></li><li><a href="#">Proposer un projet</a></li></ul></div>
+      <div>
+        <h4>La lettre d’Impact-X</h4>
+        <p style="font-size:.8rem;color:rgba(255,247,236,.55);line-height:1.55">Des nouvelles du terrain, une fois par mois. Promis, pas de spam.</p>
+        <form class="news" onsubmit="event.preventDefault();this.reset();alert('Merci — inscription enregistrée (démo).')">
+          <input type="email" placeholder="votre@email.org" aria-label="Email" required>
+          <button aria-label="S’inscrire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Impact-X — Action for Innovation &amp; Impact</span>
+      <span><a href="#">Confidentialité</a> · <a href="#">Mentions légales</a> · <a href="admin.html">Espace équipe</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="proto">
+  <b>Concept 02/03</b><span class="lbl">Chaleur</span>
+  <a href="../index.html">Toutes</a>
+  <a href="../concept-01-institut/index.html">01</a>
+  <a href="../concept-03-signal/index.html">03</a>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

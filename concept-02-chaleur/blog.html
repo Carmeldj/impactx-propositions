@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le journal — Impact-X</title>
+  <meta name="description" content="Nouvelles du terrain, résultats de recherche et histoires d'Impact-X.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html"><img src="../assets/img/logo.png" alt="Impact-X"></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Notre mission</a>
+      <a href="#">Projets</a>
+      <a href="blog.html" class="active">Le journal</a>
+      <a href="#">S’engager</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-clay btn-sm" href="#">Faire un don</a>
+      <button class="burger" aria-label="Ouvrir le menu" onclick="document.getElementById('drawer').classList.add('on')"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem">
+    <img src="../assets/img/logo.png" alt="Impact-X" style="height:44px;width:auto">
+    <button class="btn btn-ghost btn-sm" onclick="document.getElementById('drawer').classList.remove('on')">Fermer</button>
+  </div>
+  <nav style="display:flex;flex-direction:column">
+    <a href="index.html" style="font-family:var(--disp);font-weight:700;font-size:1.6rem;padding:.7rem 0;border-bottom:1px solid var(--line)">Notre mission</a>
+    <a href="#" style="font-family:var(--disp);font-weight:700;font-size:1.6rem;padding:.7rem 0;border-bottom:1px solid var(--line)">Projets</a>
+    <a href="blog.html" style="font-family:var(--disp);font-weight:700;font-size:1.6rem;padding:.7rem 0;border-bottom:1px solid var(--line)">Le journal</a>
+    <a href="#" style="font-family:var(--disp);font-weight:700;font-size:1.6rem;padding:.7rem 0;border-bottom:1px solid var(--line)">S’engager</a>
+  </nav>
+</div>
+
+<main>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">Accueil</a><span>/</span><span>Le journal</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap">
+        <h1>Le <em>journal</em>.</h1>
+        <p class="lead" style="margin:0;max-width:40ch">Histoires de terrain, résultats de recherche et coulisses de nos programmes — racontés par celles et ceux qui les vivent.</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="Filtrer les articles">
+        <button class="chip on" data-filter="all">Tout</button>
+        <button class="chip" data-filter="terrain">Terrain</button>
+        <button class="chip" data-filter="recherche">Recherche</button>
+        <button class="chip" data-filter="programmes">Programmes</button>
+        <button class="chip" data-filter="equipe">La vie de l’équipe</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap" style="padding-bottom:clamp(2rem,4vw,3rem)">
+
+    <article class="feat-post" id="featured">
+      <div class="img"><img src="../assets/img/survey.png" alt="Enquêtrice et communauté au Bénin"></div>
+      <div class="body">
+        <span class="kicker">À la une · Terrain</span>
+        <h2>De la collecte à l’impact : ce que 4 800 ménages nous ont appris</h2>
+        <p>Trois enseignements de nos enquêtes 2025 pour mieux cibler les politiques de protection sociale — et éviter les angles morts des données administratives.</p>
+        <div class="who"><span style="width:30px;height:30px;border-radius:50%;background:var(--saffron);display:grid;place-items:center;font-family:var(--disp);font-size:.6rem;font-weight:700">KA</span> Karim Agassou · 28 octobre 2025 · 8 min de lecture</div>
+      </div>
+    </article>
+
+    <div class="grid-3" id="postGrid">
+      <a class="post" href="#" data-cat="recherche">
+        <div class="img"><img src="../assets/img/vol-1.jpeg" alt="Enquêtrice sur le terrain"></div>
+        <div class="body"><span class="cat">Recherche</span><h3>La qualité des données commence par la qualité de la collecte</h3><p>Protocoles, outils numériques et contrôle qualité : notre méthode de formation.</p><div class="pfoot"><span>12 nov. 2025 · 6 min</span><span class="rd">Lire →</span></div></div>
+      </a>
+      <a class="post" href="#" data-cat="programmes">
+        <div class="img"><img src="../assets/img/noel.jpeg" alt="Sourire de Noël"></div>
+        <div class="body"><span class="cat">Programmes</span><h3>Sourire de Noël : 1 200 enfants, un même espoir</h3><p>Retour sur une mobilisation qui transforme la fin d’année en élan de solidarité.</p><div class="pfoot"><span>20 déc. 2025 · 5 min</span><span class="rd">Lire →</span></div></div>
+      </a>
+      <a class="post" href="#" data-cat="terrain">
+        <div class="img"><img src="../assets/img/field-2.webp" alt="Entretien avec une aînée"></div>
+        <div class="body"><span class="cat">Terrain</span><h3>Ce que les aînés savent et que les questionnaires ne capturent pas</h3><p>Quand l’entretien qualitatif corrige les angles morts des statistiques.</p><div class="pfoot"><span>03 nov. 2025 · 7 min</span><span class="rd">Lire →</span></div></div>
+      </a>
+      <a class="post" href="#" data-cat="recherche">
+        <div class="img"><img src="../assets/img/field-1.webp" alt="Communauté"></div>
+        <div class="body"><span class="cat">Recherche</span><h3>Protection sociale : cibler mieux, avec des données plus justes</h3><p>Pourquoi les registres sociaux doivent être mis à jour avec les communautés.</p><div class="pfoot"><span>21 oct. 2025 · 9 min</span><span class="rd">Lire →</span></div></div>
+      </a>
+      <a class="post" href="#" data-cat="terrain">
+        <div class="img"><img src="../assets/img/field-5.jpeg" alt="Classe rurale"></div>
+        <div class="body"><span class="cat">Terrain</span><h3>Éducation en zone rurale : mesurer ce qui compte vraiment</h3><p>Qualité des apprentissages, distance et sécurité : les indicateurs qui manquent.</p><div class="pfoot"><span>03 oct. 2025 · 6 min</span><span class="rd">Lire →</span></div></div>
+      </a>
+      <a class="post" href="#" data-cat="equipe">
+        <div class="img"><img src="../assets/img/community.png" alt="Équipe Impact-X"></div>
+        <div class="body"><span class="cat">La vie de l’équipe</span><h3>Impact-X renforce son ancrage en Afrique centrale</h3><p>Nouveaux partenariats et nouvelle équipe : ce qui change pour nous.</p><div class="pfoot"><span>15 sept. 2025 · 4 min</span><span class="rd">Lire →</span></div></div>
+      </a>
+      <a class="post" href="#" data-cat="programmes">
+        <div class="img"><img src="../assets/img/field-3.jpeg" alt="Projet eau"></div>
+        <div class="body"><span class="cat">Programmes</span><h3>Un puits, une école, une communauté : leçons d’un projet intégré</h3><p>Ce que nous avons appris en combinant eau, éducation et protection sociale.</p><div class="pfoot"><span>02 sept. 2025 · 8 min</span><span class="rd">Lire →</span></div></div>
+      </a>
+      <a class="post" href="#" data-cat="recherche">
+        <div class="img"><img src="../assets/img/training.png" alt="Atelier"></div>
+        <div class="body"><span class="cat">Recherche</span><h3>IA et collecte mobile : nos garde-fous éthiques</h3><p>Quatre principes appliqués avant de déployer un outil numérique sur le terrain.</p><div class="pfoot"><span>18 août 2025 · 7 min</span><span class="rd">Lire →</span></div></div>
+      </a>
+      <a class="post" href="#" data-cat="equipe">
+        <div class="img"><img src="../assets/img/field-4.jpeg" alt="École"></div>
+        <div class="body"><span class="cat">La vie de l’équipe</span><h3>Bienvenue à nos huit nouveaux volontaires</h3><p>Ils rejoignent les équipes terrain et recherche pour la saison 2026.</p><div class="pfoot"><span>04 juil. 2025 · 3 min</span><span class="rd">Lire →</span></div></div>
+      </a>
+    </div>
+
+    <div class="pager">
+      <span style="font-size:.72rem;color:var(--muted)">Page 1 sur 4 · 34 articles</span>
+      <div class="nums"><button class="on">1</button><button>2</button><button>3</button><button>4</button></div>
+      <a class="arrow-link" href="#">Suivant
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="newsband">
+      <div>
+        <p class="kicker">La lettre d’Impact-X</p>
+        <h3 style="margin-top:.6rem">Le terrain dans votre boîte mail, une fois par mois.</h3>
+      </div>
+      <form onsubmit="event.preventDefault();this.reset();alert('Merci — inscription enregistrée (démo).')">
+        <input type="email" placeholder="votre@email.org" aria-label="Email" required>
+        <button class="btn btn-clay" type="submit">Je m’inscris</button>
+      </form>
+    </div>
+  </div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-grid">
+      <div>
+        <img src="../assets/img/logo.png" alt="Impact-X">
+        <p class="about">Nous construisons un changement durable avec celles et ceux qui vivent les défis du quotidien.</p>
+      </div>
+      <div><h4>Organisation</h4><ul><li><a href="index.html">Notre mission</a></li><li><a href="#">Notre équipe</a></li><li><a href="#">Partenaires</a></li></ul></div>
+      <div><h4>S’engager</h4><ul><li><a href="#">Faire un don</a></li><li><a href="#">Devenir bénévole</a></li><li><a href="#">Devenir partenaire</a></li></ul></div>
+      <div><h4>Journal</h4><ul><li><a href="blog.html">Tous les articles</a></li><li><a href="#">Recherche</a></li><li><a href="admin.html">Espace équipe</a></li></ul></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 Impact-X</span><span><a href="#">Confidentialité</a> · <a href="#">Mentions légales</a></span></div>
+  </div>
+</footer>
+
+<div class="proto">
+  <b>Concept 02/03</b><span class="lbl">Chaleur</span>
+  <a href="../index.html">Toutes</a>
+  <a href="../concept-01-institut/index.html">01</a>
+  <a href="../concept-03-signal/index.html">03</a>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

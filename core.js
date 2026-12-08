@@ -425,7 +425,7 @@
     const st = document.createElement('style'); st.textContent = ADMIN_CSS; document.head.appendChild(st);
     const sw = document.createElement('div'); sw.className = 'ix-switch';
     const cur = (location.pathname.split('/').pop() || '');
-    sw.innerHTML = [['p1-editorial.html', '1 · Éditorial'], ['p2-data.html', '2 · Data'], ['p3-communaute.html', '3 · Communauté'], ['#/admin', '⚙ Admin']]
+    sw.innerHTML = [['index.html', '⌂ Toutes'], ['p1-editorial.html', '1 · Éditorial'], ['p2-data.html', '2 · Data'], ['p3-communaute.html', '3 · Communauté'], ['#/admin', '⚙ Admin']]
       .map(([h, l]) => `<a href="${h}" class="${cur === h ? 'on' : ''}">${l}</a>`).join('');
     document.body.appendChild(sw);
     window.addEventListener('hashchange', route);

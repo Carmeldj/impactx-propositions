@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Console — Administration Impact-X</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin">
+
+<div class="adm">
+  <aside class="aside" id="aside">
+    <a class="brand" href="index.html"><img src="../assets/img/logo.png" alt="Impact-X"></a>
+    <p class="ws">Console / édition</p>
+    <nav class="anav" aria-label="Navigation administration">
+      <button class="on" data-goto="dash">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+        Vue d’ensemble
+      </button>
+      <button data-goto="articles">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        Articles <span class="count">34</span>
+      </button>
+      <button data-goto="medias">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="10" r="1.6"/><path d="m21 15-5-5L5 19"/></svg>
+        Médias <span class="count">128</span>
+      </button>
+      <button data-goto="pages">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16M4 10h16M4 15h10M4 20h10"/></svg>
+        Pages
+      </button>
+      <button data-goto="projets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M6 7v13h12V7M9 7V4h6v3"/></svg>
+        Projets
+      </button>
+      <button data-goto="donnees">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
+        Données
+      </button>
+      <div class="sep"></div>
+      <button data-goto="reglages">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.5-2-3.4-2.3 1a7 7 0 0 0-1.7-1L14.5 3h-5l-.4 2.5a7 7 0 0 0-1.7 1l-2.3-1-2 3.4L5 11a7 7 0 0 0 0 2l-2 1.5 2 3.4 2.3-1a7 7 0 0 0 1.7 1l.4 2.5h5l.4-2.5a7 7 0 0 0 1.7-1l2.3 1 2-3.4L19 13c.1-.3.1-.7 0-1Z"/></svg>
+        Réglages
+      </button>
+    </nav>
+    <div class="bottom">
+      <a class="site" href="index.html"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 17 17 7M7 7h10v10"/></svg> Site public</a>
+      <div class="user">
+        <span class="av">KA</span>
+        <span class="nm">Karim Agassou<span>Éditeur</span></span>
+        <a class="out" href="#" aria-label="Déconnexion"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h9"/></svg></a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="atop">
+      <div class="left">
+        <button class="icon-btn" id="asideBtn" aria-label="Menu" style="display:none">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <p class="crumb">Console <span>/</span> <b id="crumbNow">Vue d’ensemble</b></p>
+      </div>
+      <div class="right">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" placeholder="Rechercher…" aria-label="Rechercher">
+        </label>
+        <a class="btn btn-lime btn-sm" href="#" onclick="openEditor();return false;">Nouvel article
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- DASH -->
+    <section class="aview on" id="view-dash">
+      <div class="ahead">
+        <div><h1>Vue d’ensemble</h1><p>Mercredi 9 décembre 2026 · 09:41 UTC · toutes les données sont synchronisées.</p></div>
+        <div class="acts"><button class="btn btn-ghost btn-sm" data-goto="medias">Importer</button><button class="btn btn-lime btn-sm" onclick="openEditor()">Écrire</button></div>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi"><div class="lb">Lectures · 30 j</div><div class="v">8 940</div><div class="d">↑ 18,2 %</div>
+          <svg viewBox="0 0 120 26" preserveAspectRatio="none"><polyline points="0,20 15,18 30,19 45,12 60,14 75,8 90,10 105,4 120,6" fill="none" stroke="#D8FF4F" stroke-width="1"/></svg></div>
+        <div class="kpi"><div class="lb">Articles publiés</div><div class="v">34</div><div class="d">↑ 4 ce mois</div>
+          <svg viewBox="0 0 120 26" preserveAspectRatio="none"><polyline points="0,22 15,20 30,21 45,17 60,15 75,14 90,10 105,9 120,6" fill="none" stroke="#D8FF4F" stroke-width="1"/></svg></div>
+        <div class="kpi"><div class="lb">Dons · décembre</div><div class="v">2 450 €</div><div class="d">↑ 12 donateurs</div>
+          <svg viewBox="0 0 120 26" preserveAspectRatio="none"><polyline points="0,24 15,20 30,22 45,16 60,18 75,12 90,13 105,7 120,4" fill="none" stroke="#D8FF4F" stroke-width="1"/></svg></div>
+        <div class="kpi"><div class="lb">Temps de lecture</div><div class="v">4 m 32</div><div class="d warn">↓ 8 s vs nov.</div>
+          <svg viewBox="0 0 120 26" preserveAspectRatio="none"><polyline points="0,8 15,10 30,9 45,13 60,12 75,16 90,15 105,19 120,18" fill="none" stroke="#2FA8E0" stroke-width="1"/></svg></div>
+      </div>
+
+      <div class="dash-grid">
+        <div class="card">
+          <div class="card-h"><h2>Trafic du journal</h2><span class="tag">01 oct → 09 déc</span></div>
+          <svg class="chart-svg" viewBox="0 0 620 170" preserveAspectRatio="none" aria-label="Courbe de trafic">
+            <g stroke="rgba(233,240,234,.08)" stroke-width="1">
+              <line x1="0" y1="20" x2="620" y2="20"/><line x1="0" y1="60" x2="620" y2="60"/>
+              <line x1="0" y1="100" x2="620" y2="100"/><line x1="0" y1="140" x2="620" y2="140"/>
+            </g>
+            <path d="M0 140 L52 132 L104 136 L156 118 L208 122 L260 96 L312 102 L364 78 L416 84 L468 58 L520 64 L572 34 L620 40 L620 170 L0 170 Z" fill="rgba(216,255,79,.07)"/>
+            <path d="M0 140 L52 132 L104 136 L156 118 L208 122 L260 96 L312 102 L364 78 L416 84 L468 58 L520 64 L572 34 L620 40" fill="none" stroke="#D8FF4F" stroke-width="1.6"/>
+            <path d="M0 154 L52 150 L104 151 L156 142 L208 145 L260 132 L312 136 L364 122 L416 126 L468 112 L520 116 L572 98 L620 102" fill="none" stroke="#2FA8E0" stroke-width="1.2" stroke-dasharray="4 4"/>
+            <circle cx="572" cy="34" r="3" fill="#D8FF4F"/>
+          </svg>
+          <div class="chart-legend"><span><i></i>Pages vues</span><span><i></i>Lectures complètes</span></div>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><h2>À publier</h2><span class="tag">3 brouillons</span></div>
+          <div class="draft-item" onclick="openEditor()"><img src="../assets/img/field-1.webp" alt=""><div><b>Protection sociale : cibler mieux</b><span>modifié il y a 2 h</span></div><span class="go">→</span></div>
+          <div class="draft-item" onclick="openEditor()"><img src="../assets/img/noel.jpeg" alt=""><div><b>Sourire de Noël 2025</b><span>modifié hier</span></div><span class="go">→</span></div>
+          <div class="draft-item" onclick="openEditor()"><img src="../assets/img/field-5.jpeg" alt=""><div><b>Éducation rurale : mesurer</b><span>prêt à publier</span></div><span class="go">→</span></div>
+          <button class="btn btn-lime btn-sm" style="width:100%;margin-top:.8rem" onclick="openEditor()">Nouvel article</button>
+        </div>
+
+        <div class="card" style="grid-column:1/-1">
+          <div class="card-h"><h2>Dernières entrées</h2><span class="tag">tri · plus récent</span></div>
+          <table class="tbl">
+            <thead><tr><th>Article</th><th>Catégorie</th><th>Statut</th><th>Date</th><th>Vues</th><th></th></tr></thead>
+            <tbody>
+              <tr><td><div class="t-title"><img src="../assets/img/survey.png" alt=""><div><b>De la collecte à l’impact</b><span>/journal/collecte-impact</span></div></div></td><td>Terrain</td><td><span class="badge pub">Publié</span></td><td>28.10.2025</td><td>1 248</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Éditer</a></td></tr>
+              <tr><td><div class="t-title"><img src="../assets/img/vol-1.jpeg" alt=""><div><b>La qualité des données</b><span>/journal/qualite-donnees</span></div></div></td><td>Recherche</td><td><span class="badge pub">Publié</span></td><td>12.11.2025</td><td>986</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Éditer</a></td></tr>
+              <tr><td><div class="t-title"><img src="../assets/img/noel.jpeg" alt=""><div><b>Sourire de Noël 2025</b><span>/journal/sourire-noel-2025</span></div></div></td><td>Programmes</td><td><span class="badge draft">Brouillon</span></td><td>—</td><td>—</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Éditer</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTICLES -->
+    <section class="aview" id="view-articles">
+      <div class="ahead">
+        <div><h1>Articles</h1><p>34 entrées · 3 brouillons · 2 en relecture</p></div>
+        <div class="acts"><button class="btn btn-ghost btn-sm">Exporter CSV</button><button class="btn btn-lime btn-sm" onclick="openEditor()">Nouvel article</button></div>
+      </div>
+      <div class="toolbar">
+        <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Filtrer…"></label>
+        <select class="select"><option>Toutes catégories</option><option>Terrain</option><option>Recherche</option><option>Programmes</option><option>Institution</option></select>
+        <div class="seg"><button class="on">Tous</button><button>Publiés</button><button>Brouillons</button></div>
+      </div>
+      <div class="tbl-wrap">
+        <div class="tbl-head"><h2>Index des articles</h2><span class="tag">34 entrées</span></div>
+        <table class="tbl">
+          <thead><tr><th>Titre</th><th>Catégorie</th><th>Auteur</th><th>Statut</th><th>Date</th><th>Vues</th><th></th></tr></thead>
+          <tbody>
+            <tr><td><div class="t-title"><img src="../assets/img/survey.png" alt=""><div><b>De la collecte à l’impact : ce que 4 800 ménages nous ont appris</b><span>/journal/collecte-impact</span></div></div></td><td>Terrain</td><td>K. Agassou</td><td><span class="badge pub">Publié</span></td><td>28.10.2025</td><td>1 248</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Éditer</a></td></tr>
+            <tr><td><div class="t-title"><img src="../assets/img/vol-1.jpeg" alt=""><div><b>La qualité des données commence par la collecte</b><span>/journal/qualite-donnees</span></div></div></td><td>Recherche</td><td>E. Lawal</td><td><span class="badge pub">Publié</span></td><td>12.11.2025</td><td>986</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Éditer</a></td></tr>
+            <tr><td><div class="t-title"><img src="../assets/img/noel.jpeg" alt=""><div><b>Sourire de Noël 2025 : 1 200 enfants</b><span>/journal/sourire-noel-2025</span></div></div></td><td>Programmes</td><td>K. Taffa</td><td><span class="badge draft">Brouillon</span></td><td>—</td><td>—</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Éditer</a></td></tr>
+            <tr><td><div class="t-title"><img src="../assets/img/field-2.webp" alt=""><div><b>Ce que les aînés savent et que les questionnaires ne capturent pas</b><span>/journal/savoirs-aines</span></div></div></td><td>Terrain</td><td>J. Daga</td><td><span class="badge">Relecture</span></td><td>—</td><td>—</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Éditer</a></td></tr>
+            <tr><td><div class="t-title"><img src="../assets/img/community.png" alt=""><div><b>Impact-X renforce son ancrage en Afrique centrale</b><span>/journal/ancrage-afrique-centrale</span></div></div></td><td>Institution</td><td>K. Agassou</td><td><span class="badge pub">Publié</span></td><td>15.09.2025</td><td>742</td><td><a class="linkish" href="#" onclick="openEditor();return false;">Éditer</a></td></tr>
+          </tbody>
+        </table>
+        <div class="pagi"><span>01–05 / 34</span><div class="pg"><button class="on">1</button><button>2</button><button>3</button><button>→</button></div></div>
+      </div>
+    </section>
+
+    <!-- EDITOR -->
+    <section class="aview" id="view-editor">
+      <div class="ed-bar">
+        <div class="l"><a href="#" onclick="gotoView('articles');return false;">← Articles</a><span class="save"><i></i> Sauvegarde auto · il y a 2 s</span></div>
+        <div style="display:flex;gap:.4rem"><button class="btn btn-ghost btn-sm">Aperçu</button><button class="btn btn-lime btn-sm" onclick="publish()">Publier</button></div>
+      </div>
+
+      <div class="ed-grid">
+        <div class="ed-main">
+          <span class="mono" style="color:var(--lime)">Article / journal</span>
+          <input class="title" id="edTitle" value="De la collecte à l’impact : ce que 4 800 ménages nous ont appris" placeholder="Titre…" style="margin-top:.35rem">
+          <textarea class="dek" id="edDek" rows="2">Trois enseignements de nos enquêtes 2025 pour mieux cibler les politiques de protection sociale.</textarea>
+
+          <div class="cover-drop" id="coverDrop">
+            <input type="file" accept="image/*" id="coverInput" aria-label="Image de couverture">
+            <div class="ph"><b>Image de couverture</b>Glisser-déposer ou cliquer · 1600 × 1000 recommandé</div>
+            <img id="coverPreview" alt="" hidden>
+            <span class="rc" id="coverName" hidden>Changer</span>
+          </div>
+
+          <div class="toolbar-ed" role="toolbar" aria-label="Mise en forme">
+            <button title="Gras" onclick="fmt('bold')"><b>B</b></button>
+            <button title="Italique" onclick="fmt('italic')"><i>I</i></button>
+            <button title="Titre" onclick="fmt('formatBlock','h3')">H2</button>
+            <button title="Citation" onclick="fmt('formatBlock','blockquote')">❝</button>
+            <span class="vl"></span>
+            <button title="Liste" onclick="fmt('insertUnorderedList')">☰</button>
+            <button title="Lien" onclick="makeLink()">↗</button>
+          </div>
+
+          <div class="body-ed" id="bodyEd" contenteditable="true">
+            <p>Sur le terrain, nous plaçons les communautés au cœur de la collecte. Enquêtes rigoureuses, outils numériques adaptés : les données racontent des réalités que les registres administratifs ignorent.</p>
+            <h3>Trois enseignements</h3>
+            <p><b>1. Les données administratives ne disent pas tout.</b> Les ménages les plus mobiles disparaissent souvent des listes officielles.</p>
+            <p><b>2. La communauté est le meilleur filtre.</b> Les comités locaux ont signalé 18 % de ménages vulnérables absents.</p>
+            <blockquote>« Cibler mieux, ce n’est pas ajouter des critères : c’est écouter plus près. »</blockquote>
+            <p><b>3. La donnée doit revenir.</b> Chaque enquête se conclut par une restitution aux habitants.</p>
+          </div>
+        </div>
+
+        <aside class="ed-side">
+          <div class="panel">
+            <h3>Publication</h3>
+            <div class="field"><label for="edStatus">Statut</label><select id="edStatus"><option>Brouillon</option><option selected>Publié</option><option>Relecture</option></select></div>
+            <div class="field"><label for="edDate">Date</label><input id="edDate" type="date" value="2026-12-09"></div>
+            <div class="publish-row"><button class="btn btn-ghost btn-sm">Brouillon</button><button class="btn btn-lime btn-sm" onclick="publish()">Publier</button></div>
+          </div>
+
+          <div class="panel">
+            <h3>Aperçu — blog</h3>
+            <div class="preview-card">
+              <div class="ph"><img id="pvImg" alt="" hidden><span id="pvEmpty">Image de couverture</span></div>
+              <div class="pc-b"><span class="cat" id="pvCat">Terrain</span><b id="pvTitle">De la collecte à l’impact : ce que 4 800 ménages nous ont appris</b><p id="pvDek">Trois enseignements de nos enquêtes 2025 pour mieux cibler les politiques de protection sociale.</p></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Organisation</h3>
+            <div class="field"><label for="edCat">Catégorie</label><select id="edCat"><option>Terrain</option><option>Recherche</option><option>Programmes</option><option>Institution</option></select></div>
+            <div class="field"><label for="edAuthor">Auteur</label><select id="edAuthor"><option>Karim Agassou</option><option>Eunice Lawal</option><option>Justin Daga</option><option>Khadidja Taffa</option></select></div>
+            <div class="field"><label for="edSlug">Permalien</label><input id="edSlug" value="collecte-impact"></div>
+          </div>
+
+          <div class="panel">
+            <h3>Médias récents</h3>
+            <div class="mini-grid">
+              <img src="../assets/img/survey.png" alt="" onclick="setCover(this)">
+              <img src="../assets/img/field-1.webp" alt="" onclick="setCover(this)">
+              <img src="../assets/img/noel.jpeg" alt="" onclick="setCover(this)">
+              <img src="../assets/img/field-2.webp" alt="" onclick="setCover(this)">
+              <img src="../assets/img/field-5.jpeg" alt="" onclick="setCover(this)">
+              <img src="../assets/img/vol-1.jpeg" alt="" onclick="setCover(this)">
+            </div>
+            <button class="btn btn-ghost btn-sm" style="width:100%;margin-top:.6rem" data-goto="medias">Médiathèque</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MEDIA -->
+    <section class="aview" id="view-medias">
+      <div class="ahead">
+        <div><h1>Médias</h1><p>128 fichiers · 42 Mo · conversion WebP automatique</p></div>
+        <div class="acts"><button class="btn btn-ghost btn-sm">Nouvel album</button></div>
+      </div>
+      <div class="toolbar">
+        <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Filtrer les fichiers…"></label>
+        <select class="select"><option>Tous les types</option><option>Photos</option><option>Documents</option></select>
+      </div>
+      <div class="media-grid">
+        <label class="upload">
+          <input type="file" accept="image/*" id="mediaInput" aria-label="Importer">
+          <span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg></span>
+          <b>Importer</b><span>JPG · PNG · WebP</span>
+        </label>
+        <div class="media-item"><img src="../assets/img/survey.png" alt=""><div class="meta2"><b>enquete-tablette.jpg</b><span>1,2M</span></div><div class="use" onclick="copyName('enquete-tablette.jpg')">Copier l’URL</div></div>
+        <div class="media-item"><img src="../assets/img/field-1.webp" alt=""><div class="meta2"><b>communaute-zou.webp</b><span>320K</span></div><div class="use" onclick="copyName('communaute-zou.webp')">Copier l’URL</div></div>
+        <div class="media-item"><img src="../assets/img/field-2.webp" alt=""><div class="meta2"><b>entretien-ainee.webp</b><span>280K</span></div><div class="use" onclick="copyName('entretien-ainee.webp')">Copier l’URL</div></div>
+        <div class="media-item"><img src="../assets/img/noel.jpeg" alt=""><div class="meta2"><b>sourire-noel.jpg</b><span>640K</span></div><div class="use" onclick="copyName('sourire-noel.jpg')">Copier l’URL</div></div>
+        <div class="media-item"><img src="../assets/img/community.png" alt=""><div class="meta2"><b>equipe-impactx.jpg</b><span>2,1M</span></div><div class="use" onclick="copyName('equipe-impactx.jpg')">Copier l’URL</div></div>
+        <div class="media-item"><img src="../assets/img/field-3.jpeg" alt=""><div class="meta2"><b>terrain-benin.jpg</b><span>410K</span></div><div class="use" onclick="copyName('terrain-benin.jpg')">Copier l’URL</div></div>
+        <div class="media-item"><img src="../assets/img/vol-1.jpeg" alt=""><div class="meta2"><b>entretien.jpg</b><span>260K</span></div><div class="use" onclick="copyName('entretien.jpg')">Copier l’URL</div></div>
+        <div class="media-item"><img src="../assets/img/field-5.jpeg" alt=""><div class="meta2"><b>ecole-rurale.jpg</b><span>290K</span></div><div class="use" onclick="copyName('ecole-rurale.jpg')">Copier l’URL</div></div>
+      </div>
+    </section>
+
+    <section class="aview" id="view-pages">
+      <div class="ahead"><div><h1>Pages</h1><p>Contenu des pages statiques, éditable sans code.</p></div><button class="btn btn-lime btn-sm" onclick="toast('Nouvelle page (démo).')">Nouvelle page</button></div>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Page</th><th>Dernière modification</th><th>Statut</th><th></th></tr></thead><tbody>
+        <tr><td><b>Accueil</b></td><td>09.12.2026</td><td><span class="badge pub">En ligne</span></td><td><a class="linkish" href="#">Éditer</a></td></tr>
+        <tr><td><b>Mission</b></td><td>21.11.2026</td><td><span class="badge pub">En ligne</span></td><td><a class="linkish" href="#">Éditer</a></td></tr>
+        <tr><td><b>Projets</b></td><td>18.11.2026</td><td><span class="badge pub">En ligne</span></td><td><a class="linkish" href="#">Éditer</a></td></tr>
+        <tr><td><b>Contact</b></td><td>02.10.2026</td><td><span class="badge pub">En ligne</span></td><td><a class="linkish" href="#">Éditer</a></td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="aview" id="view-projets">
+      <div class="ahead"><div><h1>Projets</h1><p>Avancement, financement et statut de publication.</p></div><button class="btn btn-lime btn-sm" onclick="toast('Nouveau projet (démo).')">Nouveau projet</button></div>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Projet</th><th>Pays</th><th>Avancement</th><th>Statut</th><th></th></tr></thead><tbody>
+        <tr><td><b>Enquête protection sociale</b></td><td>Bénin · Togo</td><td>65 %</td><td><span class="badge draft">En cours</span></td><td><a class="linkish" href="#">Éditer</a></td></tr>
+        <tr><td><b>Sourire de Noël 2025</b></td><td>Bénin</td><td>100 %</td><td><span class="badge pub">Terminé</span></td><td><a class="linkish" href="#">Éditer</a></td></tr>
+        <tr><td><b>École &amp; eau — Zou</b></td><td>Bénin</td><td>40 %</td><td><span class="badge">À financer</span></td><td><a class="linkish" href="#">Éditer</a></td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="aview" id="view-donnees">
+      <div class="ahead"><div><h1>Données</h1><p>Exports et jeux de données publiés.</p></div><button class="btn btn-ghost btn-sm">Nouvel export</button></div>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Jeu de données</th><th>Format</th><th>Mise à jour</th><th>Taille</th><th></th></tr></thead><tbody>
+        <tr><td><b>Enquête ménages 2025</b></td><td>CSV anonymisé</td><td>04.12.2026</td><td>2,4 Mo</td><td><a class="linkish" href="#">Télécharger</a></td></tr>
+        <tr><td><b>Registre social — pilote</b></td><td>CSV</td><td>18.11.2026</td><td>860 Ko</td><td><a class="linkish" href="#">Télécharger</a></td></tr>
+        <tr><td><b>Indicateurs éducation</b></td><td>XLSX</td><td>02.10.2026</td><td>410 Ko</td><td><a class="linkish" href="#">Télécharger</a></td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="aview" id="view-reglages">
+      <div class="ahead"><div><h1>Réglages</h1><p>Identité, intégrations et publication.</p></div><button class="btn btn-lime btn-sm" onclick="toast('Réglages enregistrés (démo).')">Enregistrer</button></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:.7rem;max-width:920px">
+        <div class="panel"><h3>Identité</h3>
+          <div class="field"><label>Nom du site</label><input value="Impact-X — Action for Innovation & Impact"></div>
+          <div class="field"><label>Tagline</label><input value="L’impact ne se raconte pas. Il se mesure."></div>
+          <div class="field"><label>Langue</label><select><option>Français</option><option>English</option></select></div>
+        </div>
+        <div class="panel"><h3>Intégrations</h3>
+          <div class="field"><label>Facebook</label><input value="facebook.com/p/Impact-x-61585232221682"></div>
+          <div class="field"><label>Lien de don</label><input value="impactx.org/don"></div>
+          <div class="field"><label>Analytics</label><input value="plausible.io/impactx.org"></div>
+        </div>
+        <div class="panel" style="grid-column:1/-1"><h3>SEO par défaut</h3>
+          <div class="field"><label>Titre</label><input value="Impact-X — Recherche, données & impact durable"></div>
+          <div class="field"><label>Description</label><textarea rows="3">ONG basée au Bénin : recherche appliquée, données probantes, protection sociale et innovation numérique en Afrique de l’Ouest et centrale.</textarea></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>
+  <span id="toastMsg">Article publié.</span>
+</div>
+
+<script src="app.js"></script>
+<script>
+  const viewIds={dash:'Vue d’ensemble',articles:'Articles',editor:'Éditeur',medias:'Médias',pages:'Pages',projets:'Projets',donnees:'Données',reglages:'Réglages'};
+  function gotoView(id){
+    document.querySelectorAll('.aview').forEach(v=>v.classList.remove('on'));
+    const v=document.getElementById('view-'+id); if(v) v.classList.add('on');
+    document.querySelectorAll('.anav button').forEach(b=>b.classList.toggle('on', b.dataset.goto===id));
+    document.getElementById('crumbNow').textContent=viewIds[id]||'';
+    window.scrollTo({top:0,behavior:'instant'});
+    document.getElementById('aside').classList.remove('open');
+  }
+  document.querySelectorAll('[data-goto]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();gotoView(el.dataset.goto);}));
+  function openEditor(){ gotoView('editor'); document.getElementById('edTitle').focus(); }
+  function fmt(cmd,val){ document.getElementById('bodyEd').focus(); document.execCommand(cmd,false,val||null); }
+  function makeLink(){ const u=prompt('Adresse du lien :','https://'); if(u) document.execCommand('createLink',false,u); }
+  function publish(){ document.getElementById('edStatus').value='Publié'; toast('Publié · visible sur le journal.'); }
+
+  // live preview
+  const t=document.getElementById('edTitle'), d=document.getElementById('edDek'), c=document.getElementById('edCat');
+  function sync(){
+    document.getElementById('pvTitle').textContent = t.value || 'Sans titre';
+    document.getElementById('pvDek').textContent = d.value || 'Ajoutez un chapô…';
+    document.getElementById('pvCat').textContent = c.value;
+  }
+  [t,d,c].forEach(el=>el.addEventListener('input',sync));
+  c.addEventListener('change',sync);
+
+  // cover
+  const coverInput=document.getElementById('coverInput');
+  coverInput.addEventListener('change',e=>{
+    const f=e.target.files[0]; if(!f) return;
+    const r=new FileReader();
+    r.onload=ev=>{ const img=document.getElementById('coverPreview'); img.src=ev.target.result; img.hidden=false;
+      const nm=document.getElementById('coverName'); nm.hidden=false;
+      const pv=document.getElementById('pvImg'); pv.src=ev.target.result; pv.hidden=false;
+      document.getElementById('pvEmpty').hidden=true; };
+    r.readAsDataURL(f);
+  });
+  function setCover(el){
+    const img=document.getElementById('coverPreview'); img.src=el.src; img.hidden=false;
+    document.getElementById('coverName').hidden=false;
+    const pv=document.getElementById('pvImg'); pv.src=el.src; pv.hidden=false;
+    document.getElementById('pvEmpty').hidden=true;
+    toast('Image de couverture mise à jour.');
+  }
+  function copyName(n){ navigator.clipboard?.writeText(n); toast('URL copiée · '+n); }
+
+  const asideBtn=document.getElementById('asideBtn');
+  if(window.matchMedia('(max-width:900px)').matches){
+    asideBtn.style.display='grid';
+    asideBtn.addEventListener('click',()=>document.getElementById('aside').classList.toggle('open'));
+  }
+</script>
+</body>
+</html>

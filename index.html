@@ -1,45 +1,528 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Impact-X — 3 propositions de site</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Space+Grotesk:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<style>
-body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;background:#f4f3ef;color:#1b2420}
-.wrap{width:min(1180px,92vw);margin:auto;padding:60px 0}
-header img{height:52px}h1{font:600 44px/1.1 'Space Grotesk',sans-serif;margin:24px 0 8px;letter-spacing:-.02em}
-.lead{color:#5d6762;max-width:720px;font-size:18px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
-a.card{display:flex;flex-direction:column;text-decoration:none;color:inherit;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06);transition:.25s}
-a.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
-.sw{height:170px;display:flex;align-items:end;padding:22px;color:#fff;font-size:34px;line-height:1}
-.c1 .sw{background:#0E3B2C;font-family:Fraunces,serif}.c2 .sw{background:linear-gradient(110deg,#04BA01,#13AEFE);font-family:'Space Grotesk',sans-serif}.c3 .sw{background:#FFC83D;color:#16201A;font-family:'Bricolage Grotesque',sans-serif;border-bottom:3px solid #16201A}
-.bd{padding:22px}.bd b{display:block;font-size:19px;margin-bottom:6px}.bd p{margin:0 0 12px;color:#5d6762;font-size:15px}
-.bd ul{margin:0;padding-left:18px;color:#3c4641;font-size:14px}
-.dots{display:flex;gap:6px;margin-bottom:12px}.dots i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.1)}
-.note{margin-top:40px;background:#fff;border-radius:18px;padding:22px 26px;font-size:15px;color:#3c4641}
-.note code{background:#eef1ef;padding:2px 6px;border-radius:5px}
-@media(max-width:900px){.grid{grid-template-columns:1fr}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Impact-X — 6 propositions de refonte</title>
+  <meta name="description" content="Six directions créatives pour le nouveau site d'Impact-X : trois directions abouties et trois explorations fonctionnelles, avec blog et administration.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#F3F1EB;--paper:#FBF9F4;--ink:#101310;--muted:#66695F;
+      --line:rgba(16,19,16,.14);--line-2:rgba(16,19,16,.07);
+      --serif:"Instrument Serif",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+    img{display:block;max-width:100%}
+    a{color:inherit;text-decoration:none}
+    ::selection{background:var(--ink);color:var(--bg)}
+    .wrap{width:min(1220px,calc(100% - 2*clamp(20px,4vw,48px)));margin-inline:auto}
+    .mono{font-family:var(--sans);font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+    .serif{font-family:var(--serif)}
+
+    header{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(243,241,235,.9);backdrop-filter:blur(12px)}
+    .head{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px}
+    .head .logo{display:flex;align-items:center;gap:.7rem}
+    .head .logo img{height:34px;width:auto}
+    .head .logo span{font-family:var(--sans);font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-left:1px solid var(--line);padding-left:.7rem;line-height:1.4}
+    .head .meta{display:flex;gap:1.4rem;font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-weight:500}
+    .head .meta b{color:var(--ink)}
+
+    .hero{padding:clamp(3rem,7vw,5.5rem) 0 clamp(2rem,4vw,3.2rem)}
+    .hero-grid{display:grid;grid-template-columns:1.45fr .55fr;gap:3rem;align-items:end}
+    .kicker{display:flex;align-items:center;gap:.7rem;color:var(--muted);margin-bottom:1.6rem}
+    .kicker::before{content:"";width:30px;height:1px;background:var(--ink)}
+    .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,6.6vw,5.8rem);line-height:.94;letter-spacing:-.02em;text-wrap:balance}
+    .hero h1 em{font-style:italic;color:#4B5A3F}
+    .hero .sub{margin-top:1.6rem;max-width:54ch;color:var(--muted);font-size:1rem}
+    .hero .side{border-left:1px solid var(--line);padding-left:1.5rem;padding-bottom:.3rem}
+    .hero .side p{font-size:.82rem;color:var(--muted);margin-bottom:1rem}
+    .hero .side .big{font-family:var(--serif);font-size:2rem;line-height:1.1;margin-bottom:.2rem}
+    .hero .side .mono{color:var(--muted);display:block}
+    .hero .side .stat + .stat{margin-top:.9rem}
+
+    .audit{background:var(--ink);color:#EDEDE5;padding:clamp(2rem,4vw,3rem) 0;border-radius:2px}
+    .audit-in{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem)}
+    .audit h3{font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9CA093;margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem}
+    .audit h3 i{width:7px;height:7px;border-radius:50%;background:#B7D35A}
+    .audit h3.warn i{background:#D97B4B}
+    .audit h3.add i{background:#6FA8D6}
+    .audit ul{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+    .audit li{font-size:.86rem;line-height:1.5;color:#D8DACF;padding-left:1rem;position:relative}
+    .audit li::before{content:"—";position:absolute;left:0;color:#74786D}
+    .audit li b{color:#fff;font-weight:600}
+
+    .section{padding:clamp(3rem,6vw,5rem) 0}
+    .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:clamp(1.6rem,3vw,2.4rem);flex-wrap:wrap}
+    .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,3.3rem);line-height:1;letter-spacing:-.015em}
+    .sec-head p{max-width:44ch;color:var(--muted);font-size:.9rem}
+    .family{margin-bottom:.9rem;display:flex;align-items:center;gap:.8rem;color:var(--muted)}
+    .family::after{content:"";flex:1;height:1px;background:var(--line)}
+    .family b{font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+    .family .count{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+    .card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden;transition:transform .3s,box-shadow .3s}
+    .card:hover{transform:translateY(-3px);box-shadow:0 26px 60px -35px rgba(16,19,16,.42)}
+    .thumb{position:relative;overflow:hidden;display:block}
+    .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+    .card:hover .thumb img{transform:scale(1.045)}
+    .thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(8,12,10,.62))}
+    .c1 .thumb img{filter:saturate(.88)}
+    .c2 .thumb img{filter:saturate(1.04)}
+    .c3 .thumb img{filter:grayscale(1) contrast(1.05)}
+    .c4 .thumb img{filter:saturate(.9)}
+    .c5 .thumb img{filter:saturate(.92)}
+    .c6 .thumb img{filter:saturate(1.05)}
+    .thumb .no{position:absolute;left:14px;top:14px;z-index:2;background:var(--paper);color:var(--ink);font-size:.58rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .55rem}
+    .thumb .badge{position:absolute;right:14px;top:14px;z-index:2;font-size:.52rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.32rem .5rem;background:rgba(8,12,10,.7);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px)}
+    .thumb .badge.live{background:#D8FF4F;color:#10130F;border-color:#D8FF4F}
+    .thumb .name{position:absolute;left:16px;bottom:14px;z-index:2;color:#fff;font-family:var(--serif);font-size:1.75rem;line-height:1}
+    .thumb .name span{display:block;font-family:var(--sans);font-size:.54rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;opacity:.72;margin-top:.45rem}
+
+    .cbody{padding:1.2rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+    .cbody h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.1;margin-bottom:.45rem}
+    .cbody .tagline{color:var(--muted);font-size:.84rem;line-height:1.55;min-height:4.2em}
+    .facts{display:grid;grid-template-columns:1fr;gap:.6rem;margin:1rem 0;padding:.9rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .fact .lbl{font-size:.55rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
+    .fact .val{font-size:.76rem;line-height:1.45}
+    .swatches{display:flex;gap:.28rem;margin-top:.3rem}
+    .swatches i{width:16px;height:16px;border-radius:50%;border:1px solid rgba(0,0,0,.1)}
+    .links{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:auto}
+    .clink{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);padding:.45rem .65rem;font-size:.66rem;font-weight:600;transition:.2s}
+    .clink:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+    .clink.primary{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+    .clink.primary:hover{opacity:.85}
+    .best{font-size:.62rem;color:var(--muted);margin-top:.8rem;line-height:1.45}
+    .best b{color:var(--ink)}
+
+    .engine-note{margin-top:1.4rem;background:var(--ink);color:#E9EBE2;padding:clamp(1.4rem,3vw,2.2rem);display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center;border-radius:2px}
+    .engine-note .mono{color:#9CA093}
+    .engine-note h3{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.05;margin-top:.6rem;font-weight:400}
+    .engine-note p{font-size:.84rem;color:#C9CCC2;line-height:1.6}
+    .engine-note p + p{margin-top:.6rem}
+    .engine-note .btnline{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(233,235,226,.35);padding:.7rem 1rem;font-size:.72rem;font-weight:600;margin-top:1rem}
+    .engine-note .btnline:hover{background:rgba(255,255,255,.08)}
+
+    .base{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+    .base .cell{background:var(--paper);padding:1.4rem}
+    .base .cell .ico{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;margin-bottom:1rem}
+    .base .cell .ico svg{width:16px;height:16px}
+    .base .cell h3{font-size:.9rem;font-weight:600;margin-bottom:.35rem;letter-spacing:-.01em}
+    .base .cell p{font-size:.8rem;color:var(--muted);line-height:1.55}
+
+    .compare{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line)}
+    .compare th{font-size:.58rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;padding:.9rem 1rem;border-bottom:1px solid var(--line);background:#EDEAE1}
+    .compare td{padding:.8rem 1rem;border-bottom:1px solid var(--line-2);font-size:.8rem;vertical-align:top;line-height:1.5}
+    .compare tr:last-child td{border-bottom:0}
+    .compare td:first-child{font-weight:600;width:170px}
+    .compare .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:.45rem;vertical-align:middle}
+
+    .reco{background:var(--paper);border:1px solid var(--line);padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(1.6rem,4vw,3rem);align-items:start}
+    .reco .mono{color:var(--muted)}
+    .reco h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.05;margin-top:.8rem}
+    .reco h2 em{font-style:italic;color:#4B5A3F}
+    .reco .copy p{color:var(--muted);font-size:.9rem;margin-bottom:.8rem}
+    .reco .copy p b{color:var(--ink)}
+    .reco .path{display:flex;flex-direction:column;gap:.7rem;margin-top:1.2rem}
+    .reco .path div{display:flex;gap:.8rem;font-size:.84rem;align-items:baseline}
+    .reco .path b{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);flex:none;width:52px}
+
+    footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem}
+    .foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.72rem;color:var(--muted)}
+    .foot a{text-decoration:underline;text-underline-offset:2px}
+    .foot .fright{display:flex;gap:1.2rem;flex-wrap:wrap}
+
+    @media (max-width:1080px){
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .engine-note{grid-template-columns:1fr;gap:1.2rem}
+    }
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns:1fr;gap:2rem}
+      .hero .side{border-left:0;border-top:1px solid var(--line);padding:1.2rem 0 0;display:flex;gap:2rem;flex-wrap:wrap}
+      .hero .side .stat + .stat{margin-top:0}
+      .audit-in{grid-template-columns:1fr;gap:1.6rem}
+      .base{grid-template-columns:1fr 1fr}
+      .reco{grid-template-columns:1fr}
+      .compare td:first-child{width:130px}
+    }
+    @media (max-width:640px){
+      .head .meta{display:none}
+      .head .logo span{display:none}
+      .cards{grid-template-columns:1fr}
+      .base{grid-template-columns:1fr}
+      .cbody .tagline{min-height:0}
+      .compare{display:block;overflow-x:auto}
+      .compare td:first-child{width:auto;min-width:120px}
+      .foot{flex-direction:column}
+    }
+    @media (prefers-reduced-motion:reduce){
+      *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
+    }
+  </style>
 </head>
-<body><div class="wrap">
-<header><img src="https://actimpactx.org/wp-content/uploads/2025/06/impactXlogoNoBG.png" alt="Impact-X"></header>
-<h1>3 propositions pour le nouveau site</h1>
-<p class="lead">Mêmes contenus (photos et textes actuels d’Impact-X), même tableau de bord d’administration, trois directions artistiques. Chaque maquette est cliquable : accueil, blog, article et espace admin.</p>
-<div class="grid">
-  <a class="card c1" href="p1-editorial.html"><div class="sw">Terre<br><em>&amp; Impact</em></div><div class="bd">
-    <div class="dots"><i style="background:#0E3B2C"></i><i style="background:#1E9E1B"></i><i style="background:#13AEFE"></i><i style="background:#F7F3EA"></i></div>
-    <b>1 · Éditorial</b><p>Fraunces + Inter. Un magazine humain et chaleureux : grandes photos, citations, récits.</p>
-    <ul><li>Rassure les bailleurs et institutions</li><li>Met en avant les histoires de terrain</li><li>Blog façon magazine</li></ul></div></a>
-  <a class="card c2" href="p2-data.html"><div class="sw">Data<br>for Good</div><div class="bd">
-    <div class="dots"><i style="background:#07131F"></i><i style="background:#04BA01"></i><i style="background:#13AEFE"></i><i style="background:#F3F7F9"></i></div>
-    <b>2 · Data & innovation</b><p>Space Grotesk + Inter + JetBrains Mono. Moderne et « tech », centré sur la méthode et les chiffres.</p>
-    <ul><li>Positionne Impact-X comme expert données</li><li>Tableau d’impact animé, bento grid</li><li>Blog avec filtres en barre latérale</li></ul></div></a>
-  <a class="card c3" href="p3-communaute.html"><div class="sw">Communauté<br>vivante</div><div class="bd">
-    <div class="dots"><i style="background:#04BA01"></i><i style="background:#13AEFE"></i><i style="background:#FFC83D"></i><i style="background:#FF6B4A"></i></div>
-    <b>3 · Communauté vivante</b><p>Bricolage Grotesque + DM Sans. Joyeux, coloré, motifs géométriques, style « autocollants ».</p>
-    <ul><li>Parle aux volontaires et aux jeunes</li><li>Idéal pour les réseaux sociaux</li><li>Blog en cartes colorées par catégorie</li></ul></div></a>
-</div>
-<div class="note"><b>Tester l’admin :</b> ouvrez une maquette puis cliquez <code>⚙ Admin</code> (bouton en bas à droite) → « Se connecter ». Créez un article avec une image de couverture téléversée, publiez-le : il apparaît aussitôt dans le blog des 3 maquettes. Modifiez aussi le titre, l’image et les chiffres de la page d’accueil. Les données de démo restent dans votre navigateur (bouton « Réinitialiser la démo » pour repartir de zéro).</div>
-</div></body></html>
+<body>
+
+<header>
+  <div class="wrap head">
+    <div class="logo">
+      <img src="assets/img/logo.png" alt="Impact-X">
+      <span>Refonte web · 6 propositions</span>
+    </div>
+    <div class="meta">
+      <span>6 directions</span>
+      <span>14 pages</span>
+      <span>Déc. <b>2026</b></span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker mono">Proposition de refonte — Impact-X</p>
+        <h1>Six directions.<br>Une même <em>mission.</em></h1>
+        <p class="sub">Deux ateliers, un seul catalogue. Trois directions abouties — accueil, journal, administration — et trois explorations fonctionnelles issues de la session Claude, réunies ici pour choisir, mélanger et lancer.</p>
+      </div>
+      <div class="side">
+        <div class="stat">
+          <span class="big">6 directions</span>
+          <span class="mono">3 abouties · 3 explorations</span>
+        </div>
+        <div class="stat">
+          <span class="big">14 pages</span>
+          <span class="mono">Accueils · blogs · admins</span>
+        </div>
+        <div class="stat">
+          <span class="big">2 moteurs</span>
+          <span class="mono">Maquette &amp; admin persistant</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-bottom:clamp(3rem,6vw,5rem)">
+    <div class="audit">
+      <div class="wrap audit-in" style="width:100%">
+        <div>
+          <h3><i></i>Ce qui fonctionne déjà</h3>
+          <ul>
+            <li>Des <b>photos de terrain fortes</b> et authentiques.</li>
+            <li>Une mission claire : <b>données, preuves, action</b>.</li>
+            <li>Une <b>couverture régionale</b> impressionnante (10 pays).</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="warn"><i></i>Ce qui freine aujourd'hui</h3>
+          <ul>
+            <li>Le journal est <b>vide</b> (« Hello world ! ») : aucune preuve d'activité.</li>
+            <li>Les compteurs restent à <b>0</b> et des liens pointent vers un <b>domaine de test</b>.</li>
+            <li>Hiérarchie et style hétérogènes : <b>trop de tout, partout</b>.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="add"><i></i>Ce que les six propositions apportent</h3>
+          <ul>
+            <li>Un <b>journal vivant</b>, filtrable, avec images et temps de lecture.</li>
+            <li>Un <b>admin qui fonctionne</b> : écrire, illustrer, publier — sans développeur.</li>
+            <li>Six <b>identités cohérentes</b>, rapides et accessibles sur mobile.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Les trois directions abouties</h2>
+        <p>Trois sites complets, autonomes, construits avec vos photos et vos mots. Administration de démonstration incluse.</p>
+      </div>
+
+      <div class="cards">
+
+        <article class="card c1">
+          <a class="thumb" href="concept-01-institut/index.html">
+            <img src="assets/img/survey.png" alt="Enquêtrice Impact-X">
+            <span class="no">Direction 01</span>
+            <span class="badge">Admin maquette</span>
+            <span class="name">Institut<span>Preuve &amp; éditorial</span></span>
+          </a>
+          <div class="cbody">
+            <h3>L'institut de recherche</h3>
+            <p class="tagline">Une allure de revue scientifique : sérif éditorial, mise en page au cordeau, chiffres traités comme des preuves.</p>
+            <div class="facts">
+              <div class="fact"><div class="lbl">Typographie</div><div class="val">Fraunces · Instrument Sans · IBM Plex Mono</div></div>
+              <div class="fact"><div class="lbl">Palette</div><div class="val">Ivoire, encre verte, terracotta
+                <div class="swatches"><i style="background:#F7F2E7"></i><i style="background:#12211C"></i><i style="background:#14503C"></i><i style="background:#C1592F"></i></div>
+              </div></div>
+            </div>
+            <div class="links">
+              <a class="clink primary" href="concept-01-institut/index.html">Accueil →</a>
+              <a class="clink" href="concept-01-institut/blog.html">Journal</a>
+              <a class="clink" href="concept-01-institut/admin.html">Admin</a>
+            </div>
+            <p class="best"><b>Pour :</b> bailleurs, institutions, appels à projets.</p>
+          </div>
+        </article>
+
+        <article class="card c2">
+          <a class="thumb" href="concept-02-chaleur/index.html">
+            <img src="assets/img/noel.jpeg" alt="Sourire de Noël 2025">
+            <span class="no">Direction 02</span>
+            <span class="badge">Admin maquette</span>
+            <span class="name">Chaleur<span>Humain &amp; communauté</span></span>
+          </a>
+          <div class="cbody">
+            <h3>La maison ouverte</h3>
+            <p class="tagline">Des formes rondes, des couleurs chaudes, des visages en grand. On raconte les gens avant les projets.</p>
+            <div class="facts">
+              <div class="fact"><div class="lbl">Typographie</div><div class="val">Bricolage Grotesque · DM Sans · Caveat</div></div>
+              <div class="fact"><div class="lbl">Palette</div><div class="val">Crème, terre cuite, safran, cacao
+                <div class="swatches"><i style="background:#FFF7EC"></i><i style="background:#BD4F2C"></i><i style="background:#F2A93B"></i><i style="background:#2C1A12"></i></div>
+              </div></div>
+            </div>
+            <div class="links">
+              <a class="clink primary" href="concept-02-chaleur/index.html">Accueil →</a>
+              <a class="clink" href="concept-02-chaleur/blog.html">Journal</a>
+              <a class="clink" href="concept-02-chaleur/admin.html">Admin</a>
+            </div>
+            <p class="best"><b>Pour :</b> collecte de dons, bénévolat, campagne de Noël.</p>
+          </div>
+        </article>
+
+        <article class="card c3">
+          <a class="thumb" href="concept-03-signal/index.html">
+            <img src="assets/img/field-1.webp" alt="Communauté au Bénin">
+            <span class="no">Direction 03</span>
+            <span class="badge">Admin maquette</span>
+            <span class="name">Signal<span>Données &amp; innovation</span></span>
+          </a>
+          <div class="cbody">
+            <h3>Le laboratoire de terrain</h3>
+            <p class="tagline">Un site sombre, technique, cadré comme une console : chiffres en direct, grille, typographie mono.</p>
+            <div class="facts">
+              <div class="fact"><div class="lbl">Typographie</div><div class="val">Space Grotesk · Inter · JetBrains Mono</div></div>
+              <div class="fact"><div class="lbl">Palette</div><div class="val">Noir profond, lime, cyan, gris signal
+                <div class="swatches"><i style="background:#070B0A"></i><i style="background:#D8FF4F"></i><i style="background:#2FA8E0"></i><i style="background:#0D1512"></i></div>
+              </div></div>
+            </div>
+            <div class="links">
+              <a class="clink primary" href="concept-03-signal/index.html">Accueil →</a>
+              <a class="clink" href="concept-03-signal/blog.html">Journal</a>
+              <a class="clink" href="concept-03-signal/admin.html">Admin</a>
+            </div>
+            <p class="best"><b>Pour :</b> crédibilité technique, partenaires data &amp; tech.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Les trois explorations Claude</h2>
+        <p>Trois maquettes issues de la session Claude, réunies par un moteur commun : les articles publiés dans l'admin apparaissent dans les trois blogs.</p>
+      </div>
+
+      <div class="cards">
+
+        <article class="card c4">
+          <a class="thumb" href="p1-editorial.html">
+            <img src="assets/img/vol-2.jpeg" alt="Communauté réunie">
+            <span class="no">Direction 04</span>
+            <span class="badge live">Admin fonctionnel</span>
+            <span class="name">Terre &amp; Impact<span>Éditorial &amp; récits</span></span>
+          </a>
+          <div class="cbody">
+            <h3>Le magazine humain</h3>
+            <p class="tagline">Grandes photos, citations et récits de terrain. Une lecture chaleureuse, pensée comme un magazine.</p>
+            <div class="facts">
+              <div class="fact"><div class="lbl">Typographie</div><div class="val">Fraunces · Inter</div></div>
+              <div class="fact"><div class="lbl">Palette</div><div class="val">Vert forêt, crème, bleu signal
+                <div class="swatches"><i style="background:#0E3B2C"></i><i style="background:#1E9E1B"></i><i style="background:#13AEFE"></i><i style="background:#F7F3EA"></i></div>
+              </div></div>
+            </div>
+            <div class="links">
+              <a class="clink primary" href="p1-editorial.html">Accueil →</a>
+              <a class="clink" href="p1-editorial.html#/blog">Journal</a>
+              <a class="clink" href="p1-editorial.html#/admin">Admin</a>
+            </div>
+            <p class="best"><b>Pour :</b> institutions, grand public, histoires de terrain.</p>
+          </div>
+        </article>
+
+        <article class="card c5">
+          <a class="thumb" href="p2-data.html">
+            <img src="assets/img/field-2.webp" alt="Entretien avec une aînée">
+            <span class="no">Direction 05</span>
+            <span class="badge live">Admin fonctionnel</span>
+            <span class="name">Data for Good<span>Méthode &amp; preuve</span></span>
+          </a>
+          <div class="cbody">
+            <h3>La démonstration par les chiffres</h3>
+            <p class="tagline">Moderne et « tech », centré sur la méthode : tableau d'impact animé, bento grid, données lisibles.</p>
+            <div class="facts">
+              <div class="fact"><div class="lbl">Typographie</div><div class="val">Space Grotesk · Inter · JetBrains Mono</div></div>
+              <div class="fact"><div class="lbl">Palette</div><div class="val">Nuit, vert, cyan, blanc froid
+                <div class="swatches"><i style="background:#07131F"></i><i style="background:#04BA01"></i><i style="background:#13AEFE"></i><i style="background:#F3F7F9"></i></div>
+              </div></div>
+            </div>
+            <div class="links">
+              <a class="clink primary" href="p2-data.html">Accueil →</a>
+              <a class="clink" href="p2-data.html#/blog">Journal</a>
+              <a class="clink" href="p2-data.html#/admin">Admin</a>
+            </div>
+            <p class="best"><b>Pour :</b> bailleurs tech, appels d'offres, recherche.</p>
+          </div>
+        </article>
+
+        <article class="card c6">
+          <a class="thumb" href="p3-communaute.html">
+            <img src="assets/img/field-3.jpeg" alt="Enfants et communauté">
+            <span class="no">Direction 06</span>
+            <span class="badge live">Admin fonctionnel</span>
+            <span class="name">Communauté vivante<span>Énergie &amp; partage</span></span>
+          </a>
+          <div class="cbody">
+            <h3>La fête partagée</h3>
+            <p class="tagline">Joyeux, coloré, motifs géométriques et style « autocollants ». Parle aux volontaires et aux jeunes.</p>
+            <div class="facts">
+              <div class="fact"><div class="lbl">Typographie</div><div class="val">Bricolage Grotesque · DM Sans</div></div>
+              <div class="fact"><div class="lbl">Palette</div><div class="val">Vert, bleu, jaune, corail
+                <div class="swatches"><i style="background:#04BA01"></i><i style="background:#13AEFE"></i><i style="background:#FFC83D"></i><i style="background:#FF6B4A"></i></div>
+              </div></div>
+            </div>
+            <div class="links">
+              <a class="clink primary" href="p3-communaute.html">Accueil →</a>
+              <a class="clink" href="p3-communaute.html#/blog">Journal</a>
+              <a class="clink" href="p3-communaute.html#/admin">Admin</a>
+            </div>
+            <p class="best"><b>Pour :</b> volontaires, réseaux sociaux, campagnes jeunes.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="engine-note">
+        <div>
+          <span class="mono">Le moteur commun</span>
+          <h3>Un admin qui publie vraiment.</h3>
+        </div>
+        <div>
+          <p>Les directions 04 à 06 partagent <b>core.js</b> : un espace administration avec connexion, création d'articles, upload d'images et publication immédiate dans les trois blogs. Les données restent dans le navigateur (démonstration).</p>
+          <p>Identifiants de démo : n'importe quel email et mot de passe. Réinitialisation possible depuis l'admin.</p>
+          <a class="btnline" href="p1-editorial.html#/admin">Tester l'admin fonctionnel
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Ce que contient chaque proposition</h2>
+        <p>Le même socle fonctionnel, décliné dans six langages graphiques.</p>
+      </div>
+      <div class="base">
+        <div class="cell">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
+          <h3>Journal éditorial</h3>
+          <p>Articles filtrables par catégorie, article à la une, temps de lecture, pagination, newsletter. Prêt à recevoir vos récits.</p>
+        </div>
+        <div class="cell">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m21 15-5-5L5 19"/></svg></div>
+          <h3>Médiathèque</h3>
+          <p>Upload par glisser-déposer, aperçu instantané, images réutilisables dans plusieurs articles.</p>
+        </div>
+        <div class="cell">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+          <h3>Éditeur d'article</h3>
+          <p>Titre, chapô, contenu riche, couverture, catégorie, auteur, SEO, brouillon ou publication, aperçu en direct.</p>
+        </div>
+        <div class="cell">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div>
+          <h3>Tableau de bord</h3>
+          <p>Lectures, dons, bénévoles, brouillons, campagnes : les bons indicateurs, sans surcharge.</p>
+        </div>
+        <div class="cell">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9Z"/></svg></div>
+          <h3>Contenu persistant</h3>
+          <p>Le moteur des directions 04–06 conserve articles et images dans le navigateur et les partage entre les trois blogs.</p>
+        </div>
+        <div class="cell">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+          <h3>Mobile &amp; accessibilité</h3>
+          <p>Responsive jusqu'à 360 px, contrastes vérifiés, navigation clavier, respect de « réduire les animations ».</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Choisir d'un coup d'œil</h2>
+      </div>
+      <table class="compare">
+        <thead>
+          <tr><th>Direction</th><th>Public prioritaire</th><th>Force</th><th>À surveiller</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="dot" style="background:#14503C"></span>01 · Institut</td><td>Bailleurs, institutions, chercheurs</td><td>Crédibilité éditoriale, rigueur</td><td>Peut paraître distant</td></tr>
+          <tr><td><span class="dot" style="background:#BD4F2C"></span>02 · Chaleur</td><td>Donateurs, bénévoles, communautés</td><td>Émotion, chaleur, conversion don</td><td>Moins « expert »</td></tr>
+          <tr><td><span class="dot" style="background:#D8FF4F"></span>03 · Signal</td><td>Partenaires tech, appels d'offres</td><td>Différenciation forte, données</td><td>Peut intimider un public large</td></tr>
+          <tr><td><span class="dot" style="background:#0E3B2C"></span>04 · Terre &amp; Impact</td><td>Grand public, institutions</td><td>Magazine humain + admin qui marche</td><td>Rythme de lecture long</td></tr>
+          <tr><td><span class="dot" style="background:#04BA01"></span>05 · Data for Good</td><td>Bailleurs tech, recherche</td><td>Preuve, méthode, modernité</td><td>Plus technique</td></tr>
+          <tr><td><span class="dot" style="background:#FFC83D"></span>06 · Communauté vivante</td><td>Jeunes, volontaires, réseaux</td><td>Énergie, partage social</td><td>Moins institutionnel</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="reco">
+        <div>
+          <p class="mono">Notre recommandation</p>
+          <h2>L'allure de l'<em>Institut</em>,<br>le moteur de <em>Claude.</em></h2>
+        </div>
+        <div class="copy">
+          <p>Impact-X a deux publics à convaincre en même temps : ceux qui financent la recherche, et ceux qui vivent les programmes. La direction <b>01</b> porte le sérieux nécessaire ; la direction <b>02</b> porte l'émotion qui déclenche le don.</p>
+          <p>La fusion la plus solide : <b>l'ossature éditoriale du 01</b>, <b>les modules chaleureux du 02</b> sur l'accueil et les campagnes, et <b>le moteur fonctionnel de la session Claude</b> pour publier sans développeur. Le <b>03</b> peut devenir la page « Recherche &amp; données ».</p>
+          <div class="path">
+            <div><b>Étape 1</b><span>Choisir la direction artistique et ajuster la palette au logo existant.</span></div>
+            <div><b>Étape 2</b><span>Garder le moteur d'administration (articles, images, blog) et le brancher sur un CMS.</span></div>
+            <div><b>Étape 3</b><span>Migrer 10 à 15 contenus, former l'équipe, publier.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot">
+      <span>Impact-X — six propositions · décembre 2026 · maquettes HTML autonomes</span>
+      <span class="fright">
+        <a href="propositions-claude.html">Galerie d'origine</a>
+        <a href="README.md">Notes techniques</a>
+        <a href="concept-01-institut/index.html">Commencer la visite</a>
+      </span>
+    </div>
+  </footer>
+
+</main>
+
+</body>
+</html>
