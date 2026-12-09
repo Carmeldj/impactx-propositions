@@ -4,9 +4,8 @@ Catalogue unique réunissant deux ateliers :
 
 - **Directions 01–03** — trois sites complets et autonomes (accueil, journal,
   administration de démonstration), images locales dans `assets/img/`.
-- **Directions 04–06** — trois explorations issues de la session Claude,
-  réunies par un moteur commun `core.js` (admin fonctionnel, contenu persistant
-  dans le navigateur).
+- **Directions 04–06** — trois explorations fonctionnelles au moteur partagé
+  `core.js` (admin fonctionnel, contenu persistant dans le navigateur).
 
 Le site est publié sur GitHub Pages :
 **https://carmeldj.github.io/impactx-propositions/**
@@ -15,7 +14,7 @@ Le site est publié sur GitHub Pages :
 
 ```
 index.html                 # galerie des six directions
-propositions-claude.html   # galerie d'origine de la session Claude
+galerie-origine.html       # ancienne galerie
 concept-01-institut/       # accueil · blog · admin · css · js
 concept-02-chaleur/
 concept-03-signal/
@@ -34,7 +33,7 @@ npx serve .
 python -m http.server 8000
 ```
 
-Un serveur local est préférable : les trois explorations Claude partagent le
+Un serveur local est préférable : les trois explorations fonctionnelles partagent le
 même `localStorage` par origine, donc les articles publiés apparaissent dans
 les trois blogs. En `file://`, chaque fichier a sa propre origine.
 
